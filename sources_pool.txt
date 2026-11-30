@@ -155,3 +155,6 @@ https://raw.githubusercontent.com/ZerooTTwo/tvbox-ysc-config/main/output/4k.json
 https://raw.githubusercontent.com/wjs1987/tvbox-auto/main/latest.json
 https://raw.githubusercontent.com/ZerooTTwo/tvbox-ysc-config/main/output/ouge.json
 https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/hccx.json
+
+# 自动发现：配置及至少一个站点依赖检查通过；播放需在客户端验证
+https://raw.githubusercontent.com/djzcy5jzwn-arch/TVBOX/main/tv.json

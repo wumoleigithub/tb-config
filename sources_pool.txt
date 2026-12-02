@@ -162,3 +162,7 @@ https://raw.githubusercontent.com/djzcy5jzwn-arch/TVBOX/main/tv.json
 # 自动发现：配置及至少一个站点依赖检查通过；播放需在客户端验证
 https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/4k.json
 https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/doc.json
+
+# 自动发现：配置及至少一个站点依赖检查通过；播放需在客户端验证
+https://raw.githubusercontent.com/hong992012/tvbox-config/master/config.json
+https://raw.githubusercontent.com/58285474/tvbox/main/output/aowu.json

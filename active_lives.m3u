@@ -85,8 +85,6 @@ http://107.150.60.122/live/gzwshd.m3u8
 http://192.151.150.154/live/ynwshd.m3u8
 #EXTINF:-1 tvg-name="广西卫视" group-title="卫视频道",广西卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxwshd
-#EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://gitee.com/suxuang/logo/raw/master/mylogo/海南卫视.png" group-title="卫视频道",海南卫视
-http://120.76.248.139/live/bfgd/4200000473.m3u8
 #EXTINF:-1 tvg-name="青海卫视" group-title="卫视频道",青海卫视
 http://107.150.60.122/live/qhws.m3u8
 #EXTINF:-1 tvg-name="甘肃卫视" group-title="卫视频道",甘肃卫视
@@ -142,11 +140,11 @@ https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FILMBOX+ Festival" tvg-name="FILMBOX+ Festival" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png" group-title="免费电影（外语）",FILMBOX+ Festival
 https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8
 #EXTINF:-1 tvg-id="FilmRise Free Movies" tvg-name="FilmRise Free Movies" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/d6f71998860459eca1bed73db5988330/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1766001381678_RokuChannel_FilmRiseFreeMovies_HUD_Logo_260x147.png" group-title="免费电影（外语）",FilmRise Free Movies
-https://tv123.cc.cd/live.php?ch=2855&sid=b09ae4a15ac3c18eed9ae7b3d7c40866&exp=1796395787&sig=a9d84b88544a934737bcdd750bfb9a92c532f60747a457a953a877a27ae968e4
+https://tv123.cc.cd/live.php?ch=2738&sid=978296ddb81cacae49840f19b6c9e0a1&exp=1796508326&sig=3fe7d1e208e0e3992e62508abf035ce3a63790924f6c7b4d8032b6661ad4e7a4
 #EXTINF:-1 tvg-id="民視" tvg-name="民視" group-title="台湾中文",民視
 http://211.72.174.95:8115/0.ts
 #EXTINF:-1 tvg-id="FilmRise Sci-Fi" tvg-name="FilmRise Sci-Fi" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c423f0f050355a6fb8bcf7644af61852/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1766158273703_RokuChannel_FilmRiseSciFI_HUD_Logo_260x147.png" group-title="免费电影（外语）",FilmRise Sci-Fi
-https://tv123.cc.cd/live.php?ch=2850&sid=b09ae4a15ac3c18eed9ae7b3d7c40866&exp=1796395787&sig=57835f4dbaa9626b81256bd6f2bbbfff6f245478188628e3fc0a69d9f09b52d5
+https://tv123.cc.cd/live.php?ch=2733&sid=978296ddb81cacae49840f19b6c9e0a1&exp=1796508326&sig=77e9e1e2c13a38f55fc3494fc4f3de6abe1c38a6278e01f99a3fc0672a0087b7
 #EXTINF:-1 tvg-id="iFilm English" tvg-name="iFilm English" tvg-logo="https://i.imgur.com/RdC0DQk.png" group-title="免费电影（外语）",iFilm English
 https://live.presstv.co.uk/hls/ifilmen.m3u8
 #EXTINF:-1 tvg-id="FightBox" tvg-name="FightBox" tvg-logo="https://i.imgur.com/mRsnztA.png" group-title="免费体育（外语）",FightBox
@@ -157,7 +155,7 @@ https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 #EXTINF:-1 tvg-id="MBC Bollywood" tvg-name="MBC Bollywood" tvg-logo="https://i.imgur.com/TTAGFHG.png" group-title="免费电影（外语）",MBC Bollywood
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
 #EXTINF:-1 tvg-id="Monster Jam" tvg-name="Monster Jam" tvg-logo="https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png" group-title="免费体育（外语）",Monster Jam
-https://jmp2.uk/plu-65c340383a116800078c8454.m3u8
+https://4b9627c7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X01vbnN0ZXJKYW1fSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="PFL MMA" tvg-name="PFL MMA" tvg-logo="https://provider-static.plex.tv/epg/cms/production/96dd0531-b500-4bd4-93ca-763cbf46defe/1500x1000_PFL_SHIELD_DARK_BG_-_Allie_Dinsmore.png" group-title="免费体育（外语）",PFL MMA
 https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
 #EXTINF:-1 tvg-id="Sharjah Sports" tvg-name="Sharjah Sports" tvg-logo="https://i5.satexpat.com/cha/ae/al-wousta-95x90.gif" group-title="免费体育（外语）",Sharjah Sports

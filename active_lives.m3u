@@ -117,6 +117,8 @@ https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 #EXTINF:-1 tvg-id="人间卫视" tvg-name="人间卫视" tvg-logo="https://i.imgur.com/hkwcBM9.png" group-title="台湾中文",人间卫视
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+#EXTINF:-1 tvg-id="澳门体育" tvg-name="澳门体育" tvg-logo="https://epg.112114.xyz/logo/%E6%BE%B3%E9%97%A8%E4%BD%93%E8%82%B2.png" group-title="体育频道",澳门体育
+https://globallive.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8
 #EXTINF:-1 tvg-id="beIN SPORTS XTRA" tvg-name="beIN SPORTS XTRA" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="免费体育（外语）",beIN SPORTS XTRA
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Red Bull TV" tvg-name="Red Bull TV" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="免费体育（外语）",Red Bull TV
@@ -133,14 +135,10 @@ https://jmp2.uk/plu-64a3d96f060e830008af6745.m3u8
 https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FILMBOX+ Festival" tvg-name="FILMBOX+ Festival" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bfestival.png" group-title="免费电影（外语）",FILMBOX+ Festival
 https://dash3.antik.sk/live/test_filmbox_arthouse_atk_1200/playlist.m3u8
-#EXTINF:-1 tvg-id="Eleven Sports 2" tvg-name="Eleven Sports 2" tvg-logo="https://i.imgur.com/bTIRgqG.png" group-title="免费体育（外语）",Eleven Sports 2
-https://tv123.cc.cd/live.php?ch=1726&sid=04af8660f45c4c0d0836fd2a807c6387&exp=1796593512&sig=acc180f0788e0b4d2530d55a77f6bc86e7b411a8752066053a0ec91f521864db
 #EXTINF:-1 tvg-id="FilmRise Free Movies" tvg-name="FilmRise Free Movies" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/d6f71998860459eca1bed73db5988330/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1766001381678_RokuChannel_FilmRiseFreeMovies_HUD_Logo_260x147.png" group-title="免费电影（外语）",FilmRise Free Movies
-https://tv123.cc.cd/live.php?ch=2774&sid=04af8660f45c4c0d0836fd2a807c6387&exp=1796593512&sig=004ac3f067a4147f16ad8a7270c247e96066c65020c19a2436455109775f8550
+https://tv123.cc.cd/live.php?ch=2838&sid=00ca63650aff09ec14aa05d35346e314&exp=1796683733&sig=0f7f2adad32d9cd0562216edeac94f6f224e5c4326ff7d17c3537fd722ec5a5a
 #EXTINF:-1 tvg-id="民視" tvg-name="民視" group-title="台湾中文",民視
 http://211.72.174.95:8115/0.ts
-#EXTINF:-1 tvg-id="Eleven Sports 3" tvg-name="Eleven Sports 3" tvg-logo="https://i.imgur.com/bWjGol4.png" group-title="免费体育（外语）",Eleven Sports 3
-https://tv123.cc.cd/live.php?ch=1727&sid=04af8660f45c4c0d0836fd2a807c6387&exp=1796593512&sig=0186a44bf42ebd1a218f9af764ad855d3afe3e28c721e4effcd65a76f80bb96c
 #EXTINF:-1 tvg-id="iFilm English" tvg-name="iFilm English" tvg-logo="https://i.imgur.com/RdC0DQk.png" group-title="免费电影（外语）",iFilm English
 https://live.presstv.co.uk/hls/ifilmen.m3u8
 #EXTINF:-1 tvg-id="FightBox" tvg-name="FightBox" tvg-logo="https://i.imgur.com/mRsnztA.png" group-title="免费体育（外语）",FightBox
@@ -154,6 +152,8 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a2
 https://4b9627c7.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X01vbnN0ZXJKYW1fSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="PFL MMA" tvg-name="PFL MMA" tvg-logo="https://provider-static.plex.tv/epg/cms/production/96dd0531-b500-4bd4-93ca-763cbf46defe/1500x1000_PFL_SHIELD_DARK_BG_-_Allie_Dinsmore.png" group-title="免费体育（外语）",PFL MMA
 https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
+#EXTINF:-1 tvg-id="RACER International" tvg-name="RACER International" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dd4e5871-4347-49e3-9ea1-a8770ea9c518/RACER_Intl_logo_1500x1000.png" group-title="免费体育（外语）",RACER International
+https://tv123.cc.cd/live.php?ch=1988&sid=00ca63650aff09ec14aa05d35346e314&exp=1796683733&sig=a25a404bac54b82e77a64fe92fd5a94df1ad7858c6e71d55731f576046611168
 #EXTINF:-1 tvg-id="Sharjah Sports" tvg-name="Sharjah Sports" tvg-logo="https://i5.satexpat.com/cha/ae/al-wousta-95x90.gif" group-title="免费体育（外语）",Sharjah Sports
 https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Stadium" tvg-name="Stadium" tvg-logo="https://i.imgur.com/6ae9E8d.png" group-title="免费体育（外语）",Stadium

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T09:39:16.836208+00:00",
+  "checked_at": "2026-12-07T10:43:03.122796+00:00",
   "validation_scope": "Configuration, JAR checksum/classes and public catalog APIs only. No Android plugin execution or movie playback verification.",
   "current": {
     "state": "ready",
@@ -776,7 +776,7 @@
       "site_count": 0,
       "url": "https://tv.xn--yhqu5zs87a.top",
       "http_status": 200,
-      "elapsed": 0.2690682260000017
+      "elapsed": 0.1990928029999992
     },
     {
       "state": "ready",
@@ -1122,7 +1122,7 @@
       ],
       "url": "https://g.3344550.xyz/https://raw.githubusercontent.com/jigedos/1024/master/jsm.json",
       "http_status": 200,
-      "elapsed": 0.10268532299997446
+      "elapsed": 0.09637669100000323
     },
     {
       "state": "ready",
@@ -1377,7 +1377,7 @@
       ],
       "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
       "http_status": 200,
-      "elapsed": 2.8408003889999804
+      "elapsed": 1.1425814830000007
     },
     {
       "url": "https://gitee.com/lukei7/lib/raw/Luck/%E8%87%AA%E5%BB%BA.json",
@@ -1418,7 +1418,7 @@
       "site_count": 0,
       "url": "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer",
       "http_status": 200,
-      "elapsed": 0.8579295539999805
+      "elapsed": 0.8821273599999984
     },
     {
       "url": "https://xn--sdds-rp5imh.v.nxog.top/apitv.php?id=3",
@@ -1611,7 +1611,7 @@
       ],
       "url": "http://home.jundie.top:81/top98.json",
       "http_status": 200,
-      "elapsed": 1.0049916350000103
+      "elapsed": 0.8772963890000014
     },
     {
       "url": "https://9xi4o.tk/0725.json",
@@ -1636,7 +1636,7 @@
       "site_count": 0,
       "url": "https://gitlab.com/lzc1021lzc/hjfggzs.hjys/-/raw/main/hjys.free.json",
       "http_status": 200,
-      "elapsed": 0.17969190299999127
+      "elapsed": 0.6432906910000042
     },
     {
       "url": "http://影视仓.com/",
@@ -1661,7 +1661,7 @@
       "site_count": 0,
       "url": "http://fty.888484.xyz/tv",
       "http_status": 200,
-      "elapsed": 1.008841603999997
+      "elapsed": 0.5207432119999993
     },
     {
       "state": "invalid",
@@ -1670,7 +1670,7 @@
       "site_count": 0,
       "url": "http://xhztv.top/4k.json",
       "http_status": 200,
-      "elapsed": 0.279116958000003
+      "elapsed": 0.14198229700000553
     },
     {
       "url": "http://tv.nxog.top/m",
@@ -1687,7 +1687,7 @@
           "state": "ok",
           "reason": "JAR and class verified; requires TVBox playback check",
           "key": "豆瓣2",
-          "name": "📢万事顺意、喜气洋洋、阖家幸福、岁岁平安！",
+          "name": "📢仅限测试用，请勿演示贩卖购买，谨防上当受骗！",
           "type": 3
         },
         {
@@ -1786,7 +1786,7 @@
       ],
       "url": "https://tv.nxog.top/m/111.php?ou=公众号欧歌app&mz=index&jar=index&123&b=tv",
       "http_status": 200,
-      "elapsed": 0.6970820930000059
+      "elapsed": 0.5994748239999979
     },
     {
       "url": "http://www.mpanso.com/小米/DEMO.json",
@@ -1803,7 +1803,7 @@
       "site_count": 0,
       "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top/",
       "http_status": 200,
-      "elapsed": 8.993011857999988
+      "elapsed": 0.986424741999997
     },
     {
       "state": "invalid",
@@ -1812,7 +1812,7 @@
       "site_count": 0,
       "url": "http://tv.999888987.xyz",
       "http_status": 200,
-      "elapsed": 8.807437141000008
+      "elapsed": 0.8576402810000019
     },
     {
       "state": "invalid",
@@ -1821,7 +1821,7 @@
       "site_count": 0,
       "url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
       "http_status": 200,
-      "elapsed": 0.09245133300001385
+      "elapsed": 0.17982481699999653
     },
     {
       "url": "https://gh.aptv.app/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
@@ -1838,7 +1838,7 @@
           "state": "ok",
           "reason": "JAR and class verified; requires TVBox playback check",
           "key": "点我切源",
-          "name": "片单┃ <Fix AI>",
+          "name": "片单┃ <修复嘟嘟>",
           "type": 3
         },
         {
@@ -2192,12 +2192,12 @@
           "state": "ok",
           "url": "https://raw.githubusercontent.com/qist/tvbox/master/jar/fan.txt",
           "reason": "",
-          "md5": "a9d8ba6bf7504911dd5f7ad01f4efad8"
+          "md5": "95f26899d1e3329c032aff66d595eed2"
         }
       ],
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/fty.json",
       "http_status": 200,
-      "elapsed": 0.12977907399999822
+      "elapsed": 0.1474011250000018
     },
     {
       "state": "ready",
@@ -2536,13 +2536,6 @@
           "reason": "JAR and class verified; requires TVBox playback check",
           "key": "指南",
           "name": "指南 • 4K",
-          "type": 3
-        },
-        {
-          "state": "ok",
-          "reason": "JAR and class verified; requires TVBox playback check",
-          "key": "小丑",
-          "name": "小丑 • 4K",
           "type": 3
         },
         {
@@ -3337,8 +3330,8 @@
           "type": 3
         }
       ],
-      "ready_count": 120,
-      "site_count": 162,
+      "ready_count": 119,
+      "site_count": 161,
       "jars": [
         {
           "state": "ok",
@@ -3349,7 +3342,7 @@
       ],
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
       "http_status": 200,
-      "elapsed": 0.16777182800001356
+      "elapsed": 0.16681711799999732
     },
     {
       "state": "ready",
@@ -3618,13 +3611,6 @@
           "reason": "JAR and class verified; requires TVBox playback check",
           "key": "指南",
           "name": "指南 • 4K",
-          "type": 3
-        },
-        {
-          "state": "ok",
-          "reason": "JAR and class verified; requires TVBox playback check",
-          "key": "小丑",
-          "name": "小丑 • 4K",
           "type": 3
         },
         {
@@ -4153,8 +4139,8 @@
           "type": 3
         }
       ],
-      "ready_count": 113,
-      "site_count": 114,
+      "ready_count": 112,
+      "site_count": 113,
       "jars": [
         {
           "state": "ok",
@@ -4165,7 +4151,7 @@
       ],
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/xiaosa/api.json",
       "http_status": 200,
-      "elapsed": 0.1174799369999846
+      "elapsed": 0.17304628400000155
     },
     {
       "state": "ready",
@@ -4553,7 +4539,7 @@
       ],
       "url": "https://raw.githubusercontent.com/mrgaoshuiquan/tvbox-config/main/tvbox.json",
       "http_status": 200,
-      "elapsed": 0.11918481899999733
+      "elapsed": 0.17945913800000568
     },
     {
       "state": "ready",
@@ -4941,7 +4927,7 @@
       ],
       "url": "https://raw.githubusercontent.com/mrgaoshuiquan/tvbox-config/main/jhkx-full.json",
       "http_status": 200,
-      "elapsed": 0.13671065199997656
+      "elapsed": 0.2501856579999995
     },
     {
       "state": "ready",
@@ -5175,7 +5161,7 @@
       ],
       "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/aa.json",
       "http_status": 200,
-      "elapsed": 0.1486500460000002
+      "elapsed": 0.16321675300000038
     },
     {
       "state": "ready",
@@ -5291,10 +5277,10 @@
       ],
       "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/wv.json",
       "http_status": 200,
-      "elapsed": 0.11251980299999786
+      "elapsed": 0.17295890899999478
     },
     {
-      "state": "unknown",
+      "state": "ready",
       "sites": [
         {
           "state": "unknown",
@@ -5339,477 +5325,477 @@
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "豆瓣",
           "name": "搜索 | 豆瓣[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "TGYunPanLocal",
           "name": "搜索 | TG[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "Youtube",
           "name": "视频 | Youtube[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "FirstAid",
           "name": "科普 | 急救[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "配置中心",
           "name": "配置 | 中心[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "酷狗",
           "name": "音频 | 酷狗[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "Iktv",
           "name": "MV | KTV[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "Yinyuetai",
           "name": "MV | 音悦台[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "AliShareEBook",
           "name": "书籍 | 分享[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "荐片弹幕版",
           "name": "弹幕 | 荐片[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "Bdys_spider",
           "name": "弹幕 | 哔滴[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "天天",
           "name": "弹幕 | 天天[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "追剧",
           "name": "弹幕 | 追剧[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "invalid",
+          "reason": "spider class missing: NanGua",
           "key": "NanGua",
           "name": "弹幕 | 南瓜[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "PushShare",
           "name": "弹幕 | 资源分享[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "PikPakShare",
           "name": "弹幕 | PikPak分享[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "AliShare",
           "name": "弹幕 | 影视分享[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "ThunderShare",
           "name": "弹幕 | 迅雷分享[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "QuarkShare",
           "name": "弹幕 | 夸克分享[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "115Share",
           "name": "弹幕 | 115分享[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "UCShare",
           "name": "弹幕 | UC分享[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "SambaShare",
           "name": "弹幕 | Samba分享[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "Wogg",
           "name": "弹幕 | 玩偶[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "Wobg",
           "name": "弹幕 | 表哥[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "yydsys",
           "name": "弹幕 | 老哥[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "蜡笔网盘",
           "name": "弹幕 | 蜡笔[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "Mogg",
           "name": "网盘 | 木偶哥哥[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "土豆",
           "name": "网盘 | 土豆[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "小米网盘",
           "name": "网盘 | 小米[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "Xinshijue",
           "name": "弹幕 | 新视觉[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "Moli",
           "name": "弹幕 | HDmoli[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "Bt0",
           "name": "弹幕 | 不太灵[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "ddys",
           "name": "弹幕 | 低端[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "美剧迷",
           "name": "弹幕 | 美剧迷[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "Ppxzy",
           "name": "弹幕 | 皮皮虾[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "新6V",
           "name": "弹幕 | 新6V[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "4KHDR",
           "name": "弹幕 | 4KHDR[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "校长影视",
           "name": "弹幕 | 校长[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "团长资源",
           "name": "弹幕 | 团长[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "Hdhive",
           "name": "弹幕 | 影巢[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "Panta",
           "name": "弹幕 | 盘Ta[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "YunPan",
           "name": "弹幕 | 云盘[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "Wo4k",
           "name": "弹幕 | 玩偶4k[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "Xpanpan",
           "name": "弹幕 | 小盘盘[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "Gaoqing",
           "name": "弹幕 | 高清网[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "音范丝",
           "name": "弹幕 | 音范丝[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "TGYunPan",
           "name": "网盘 | TG搜索[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "YingSo",
           "name": "磁力 | 影搜[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "盘友圈",
           "name": "网盘 | 盘友圈",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "88Pan",
           "name": "网盘 | 88网盘[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "PikaSo",
           "name": "网盘 | 皮卡搜[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "csp_HunHePan",
           "name": "网盘 | 混合盘[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "秒搜",
           "name": "网盘 | 秒搜[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "Libvio",
           "name": "网盘 | LIBVIO[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "DaPanSo",
           "name": "网盘 | 大盘搜[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "Qianfan",
           "name": "网盘 | 千帆[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "YunSo",
           "name": "网盘 | 小云[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "YunPanOne",
           "name": "网盘 | 云盘[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "invalid",
+          "reason": "spider class missing: Gitcafe",
           "key": "Gitcafe",
           "name": "阿里 | 纸条[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "小紙條",
           "name": "阿里 | 小紙條[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "invalid",
+          "reason": "spider class missing: Dovx",
           "key": "七夜",
           "name": "阿里 | 七夜[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "盤搜索",
           "name": "阿里 | 盤搜索[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "找資源",
           "name": "阿里 | 找資源[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "易搜",
           "name": "阿里 | 易搜[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "盘搜",
           "name": "阿里 | 盘搜[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "UP云搜",
           "name": "阿里 | up云搜[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "Funletu",
           "name": "夸克  | 趣盘搜[jar]",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "QuarkPanso",
           "name": "夸克 | 盘搜[jar]",
           "type": 3
@@ -6543,15 +6529,15 @@
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "push_quark",
           "name": "夸克 | 推送",
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "push_agent",
           "name": "手机 | 推送[jar]",
           "type": 3
@@ -7355,8 +7341,8 @@
           "type": 3
         },
         {
-          "state": "unknown",
-          "reason": "download time budget exhausted",
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "應用商店",
           "name": "應用商店",
           "type": 3
@@ -7376,18 +7362,19 @@
           "type": 3
         }
       ],
-      "ready_count": 0,
+      "ready_count": 68,
       "site_count": 297,
       "jars": [
         {
-          "state": "unknown",
+          "state": "ok",
           "url": "https://ghproxy.net/https://raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar",
-          "reason": "download time budget exhausted"
+          "reason": "",
+          "md5": "dffec63fb83a2b31b8606bd4bf6bead9"
         }
       ],
       "url": "https://raw.githubusercontent.com/hkuc/tvbox-config/main/tv/0/js.json",
       "http_status": 200,
-      "elapsed": 0.16132045300000186
+      "elapsed": 0.218300873000004
     },
     {
       "state": "ready",
@@ -8133,7 +8120,7 @@
       ],
       "url": "https://6800.kstore.vip/fish.json",
       "http_status": 200,
-      "elapsed": 0.6647557659999848
+      "elapsed": 0.40209197699999777
     },
     {
       "state": "ready",
@@ -8739,7 +8726,7 @@
       "jars": [],
       "url": "https://raw.githubusercontent.com/scovis/TVBox/main/R18.json",
       "http_status": 200,
-      "elapsed": 0.20088314000000196
+      "elapsed": 0.19097908100000183
     },
     {
       "state": "ready",
@@ -9408,7 +9395,7 @@
       ],
       "url": "https://raw.githubusercontent.com/cluntop/tvbox/main/box.json",
       "http_status": 200,
-      "elapsed": 0.15223424100000216
+      "elapsed": 0.19019499600000245
     },
     {
       "state": "ready",
@@ -21009,7 +20996,7 @@
       ],
       "url": "https://raw.githubusercontent.com/hebijunge/tvbox-config/main/tvbox_recommended.json",
       "http_status": 200,
-      "elapsed": 0.2815899629999876
+      "elapsed": 0.2792681060000035
     },
     {
       "state": "ready",
@@ -21097,7 +21084,7 @@
       "jars": [],
       "url": "https://raw.githubusercontent.com/lee-905/Lee-XFYIR-588/main/tvbox.json",
       "http_status": 200,
-      "elapsed": 0.13390929999999912
+      "elapsed": 0.1951496490000011
     },
     {
       "state": "ready",
@@ -21493,7 +21480,7 @@
       ],
       "url": "https://raw.githubusercontent.com/JianghaoPi/my-tvbox-sources/main/output/4k.json",
       "http_status": 200,
-      "elapsed": 0.14694901999999388
+      "elapsed": 0.18865979699999968
     },
     {
       "state": "ready",
@@ -21940,7 +21927,7 @@
       ],
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/4k.json",
       "http_status": 200,
-      "elapsed": 0.11934490400000186
+      "elapsed": 0.13863616999999806
     },
     {
       "state": "ready",
@@ -22090,7 +22077,7 @@
       ],
       "url": "https://raw.githubusercontent.com/larry-biu/tvbox-config/main/tvbox.json",
       "http_status": 200,
-      "elapsed": 0.122919306
+      "elapsed": 0.19352298999999817
     },
     {
       "state": "ready",
@@ -33691,7 +33678,7 @@
       ],
       "url": "https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/main/tvbox_recommended.json",
       "http_status": 200,
-      "elapsed": 10.110387502000009
+      "elapsed": 4.797121343000001
     },
     {
       "state": "ready",
@@ -33805,7 +33792,7 @@
       ],
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/ouge.json",
       "http_status": 200,
-      "elapsed": 0.11736720100000753
+      "elapsed": 0.17353561699999887
     },
     {
       "state": "ready",
@@ -33955,7 +33942,7 @@
       ],
       "url": "https://raw.githubusercontent.com/larry-biu/tvbox-config/main/config.json",
       "http_status": 200,
-      "elapsed": 0.128854189000009
+      "elapsed": 0.19514905500000168
     },
     {
       "state": "ready",
@@ -34031,12 +34018,12 @@
           "state": "ok",
           "url": "https://gh-proxy.com/https://raw.githubusercontent.com/22yune/tvbox-kids/refs/heads/main/spider/kids.jar",
           "reason": "",
-          "md5": "029edcc9e9a3eee08852c3813b0babcd"
+          "md5": "5f868ed53c2a586aa5923d807944c586"
         }
       ],
       "url": "https://raw.githubusercontent.com/22yune/tvbox-kids/main/kids.json",
       "http_status": 200,
-      "elapsed": 0.126115206999998
+      "elapsed": 0.2562236790000014
     },
     {
       "state": "ready",
@@ -34409,7 +34396,7 @@
       ],
       "url": "https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/b.json",
       "http_status": 200,
-      "elapsed": 0.13645296100000337
+      "elapsed": 0.16975578499999955
     },
     {
       "state": "ready",
@@ -34425,7 +34412,7 @@
           "state": "ok",
           "reason": "JAR and class verified; requires TVBox playback check",
           "key": "Doubanaaaa",
-          "name": "🐮【更新日期:20261205】🐮",
+          "name": "🐮【更新日期:20261207】🐮",
           "type": 3
         },
         {
@@ -35106,14 +35093,14 @@
       "jars": [
         {
           "state": "ok",
-          "url": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg",
+          "url": "http://oss4liview.moji.com/thd_file/2026/12/07/e86021110203ef4722d600b5fec2678d.jpg",
           "reason": "",
-          "md5": "0685987f8e4761ac543ab6365cdcf11a"
+          "md5": "021d414478288bfa7f1732be1696b311"
         }
       ],
       "url": "https://9280.kstore.vip/newwex.json",
       "http_status": 200,
-      "elapsed": 0.654889981999986
+      "elapsed": 0.3959827589999989
     },
     {
       "state": "ready",
@@ -35474,7 +35461,7 @@
       ],
       "url": "https://raw.githubusercontent.com/Inliang/tvbox/main/feimao.json",
       "http_status": 200,
-      "elapsed": 0.1416001949999952
+      "elapsed": 0.34074287499999656
     },
     {
       "state": "ready",
@@ -35672,7 +35659,7 @@
       ],
       "url": "https://www.yingm.cc/dm/dm.json",
       "http_status": 200,
-      "elapsed": 0.937660290000025
+      "elapsed": 1.2526828330000015
     },
     {
       "state": "ready",
@@ -36572,7 +36559,7 @@
       ],
       "url": "https://raw.githubusercontent.com/Inliang/tvbox/main/zijian.json",
       "http_status": 200,
-      "elapsed": 0.15894846999998435
+      "elapsed": 0.4523674749999955
     },
     {
       "state": "ready",
@@ -36597,7 +36584,7 @@
       ],
       "url": "https://raw.githubusercontent.com/NASSD124/tvbox5/main/tvbox92.json",
       "http_status": 200,
-      "elapsed": 0.1249513420000028
+      "elapsed": 0.364045376
     },
     {
       "state": "ready",
@@ -36610,8 +36597,8 @@
           "type": 1
         },
         {
-          "state": "unknown",
-          "reason": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>",
+          "state": "invalid",
+          "reason": "API did not return a movie catalog",
           "key": "csp_xml_番茄资源",
           "name": "🐝番茄资源",
           "type": 1
@@ -36748,7 +36735,7 @@
       "jars": [],
       "url": "https://raw.githubusercontent.com/xxl6097/TVBoxTV/main/docs/store/sites.json",
       "http_status": 200,
-      "elapsed": 0.12190587800000685
+      "elapsed": 0.4004045520000048
     },
     {
       "state": "ready",
@@ -36913,7 +36900,7 @@
       "jars": [],
       "url": "https://raw.githubusercontent.com/zhujiejie/tvbox/main/%E5%BD%B1%E8%A7%86%E4%BB%93%E6%8E%A5%E5%8F%A3_%E8%B1%86%E7%93%A3%E9%A6%96%E9%A1%B5.json",
       "http_status": 200,
-      "elapsed": 0.13108873199999493
+      "elapsed": 0.25714193200000324
     },
     {
       "state": "ready",
@@ -36926,8 +36913,8 @@
           "type": 1
         },
         {
-          "state": "unknown",
-          "reason": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>",
+          "state": "invalid",
+          "reason": "API did not return a movie catalog",
           "key": "csp_xml_番茄资源",
           "name": "🐝番茄资源",
           "type": 1
@@ -37064,7 +37051,7 @@
       "jars": [],
       "url": "https://raw.githubusercontent.com/xxl6097/TVBoxTV/main/docs/store/subscribe.json",
       "http_status": 200,
-      "elapsed": 0.12904406699999527
+      "elapsed": 0.2001068319999959
     },
     {
       "state": "ready",
@@ -37235,6 +37222,13 @@
           "reason": "JAR and class verified; requires TVBox playback check",
           "key": "橘汁",
           "name": "橘浆 | 免扫4K",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "蓝鹰",
+          "name": "苍鹰 | 免扫4K",
           "type": 3
         },
         {
@@ -37723,13 +37717,6 @@
         {
           "state": "ok",
           "reason": "JAR and class verified; requires TVBox playback check",
-          "key": "app影院",
-          "name": "🔥app影院🔥",
-          "type": 3
-        },
-        {
-          "state": "ok",
-          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "csp_星辰",
           "name": "星辰┃影视",
           "type": 3
@@ -38052,13 +38039,6 @@
         {
           "state": "ok",
           "reason": "catalog API responds; playback not verified",
-          "key": "wujin_无尽",
-          "name": "♾️┃无尽┃采集",
-          "type": 1
-        },
-        {
-          "state": "ok",
-          "reason": "catalog API responds; playback not verified",
           "key": "csp_xml_光速",
           "name": "❤光速资源",
           "type": 1
@@ -38099,8 +38079,8 @@
           "type": 1
         },
         {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
+          "state": "ok",
+          "reason": "catalog API responds; playback not verified",
           "key": "淘片资源",
           "name": "❤淘片资源",
           "type": 1
@@ -38166,6 +38146,13 @@
           "reason": "catalog inspection budget exhausted",
           "key": "金鹰资源",
           "name": "金鹰资源(切)",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "建安采集",
+          "name": "影视 • 建安",
           "type": 1
         },
         {
@@ -38454,7 +38441,7 @@
       ],
       "url": "https://raw.githubusercontent.com/niubihu1/tvbox/main/1.json",
       "http_status": 200,
-      "elapsed": 0.14888498799999184
+      "elapsed": 0.1935749049999984
     },
     {
       "state": "ready",
@@ -40551,7 +40538,7 @@
       ],
       "url": "https://raw.githubusercontent.com/ne7359/tvurl/main/js.json",
       "http_status": 200,
-      "elapsed": 0.10950655199999915
+      "elapsed": 0.21333052999999325
     },
     {
       "state": "ready",
@@ -41736,7 +41723,7 @@
           "state": "ok",
           "reason": "JAR and class verified; requires TVBox playback check",
           "key": "wex_Doubanaaaa",
-          "name": "🐮【更新日期:20261205】🐮",
+          "name": "🐮【更新日期:20261206】🐮",
           "type": 3
         },
         {
@@ -42107,14 +42094,14 @@
         },
         {
           "state": "ok",
-          "url": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg",
+          "url": "http://oss4liview.moji.com/thd_file/2026/12/06/1a22b4445703d74d897dfc2b747172cc.jpg",
           "reason": "",
-          "md5": "0685987f8e4761ac543ab6365cdcf11a"
+          "md5": "3d05302028877115c7469a681efba898"
         }
       ],
       "url": "https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json",
       "http_status": 200,
-      "elapsed": 0.13331808399999545
+      "elapsed": 0.2790692420000056
     },
     {
       "state": "ready",
@@ -43299,7 +43286,7 @@
           "state": "ok",
           "reason": "JAR and class verified; requires TVBox playback check",
           "key": "wex_Doubanaaaa",
-          "name": "🐮【更新日期:20261205】🐮",
+          "name": "🐮【更新日期:20261206】🐮",
           "type": 3
         },
         {
@@ -43670,14 +43657,14 @@
         },
         {
           "state": "ok",
-          "url": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg",
+          "url": "http://oss4liview.moji.com/thd_file/2026/12/06/1a22b4445703d74d897dfc2b747172cc.jpg",
           "reason": "",
-          "md5": "0685987f8e4761ac543ab6365cdcf11a"
+          "md5": "3d05302028877115c7469a681efba898"
         }
       ],
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json",
       "http_status": 200,
-      "elapsed": 0.1494007070000123
+      "elapsed": 0.307090125000002
     },
     {
       "state": "ready",
@@ -43702,7 +43689,7 @@
       ],
       "url": "https://raw.githubusercontent.com/muninZhang/Tvbox/main/config.json",
       "http_status": 200,
-      "elapsed": 0.15307846599998243
+      "elapsed": 0.23496520300000157
     },
     {
       "state": "ready",
@@ -43839,7 +43826,7 @@
       "jars": [],
       "url": "https://raw.githubusercontent.com/jiahua151526-maker/tvbox/main/sites.json",
       "http_status": 200,
-      "elapsed": 0.1383449069999756
+      "elapsed": 1.349166002000004
     },
     {
       "state": "ready",
@@ -44480,7 +44467,7 @@
       "jars": [],
       "url": "https://raw.githubusercontent.com/jiahua151526-maker/tvbox/main/ysc_cms.json",
       "http_status": 200,
-      "elapsed": 0.29841911699998036
+      "elapsed": 1.000410844000001
     },
     {
       "state": "ready",
@@ -44575,7 +44562,7 @@
       ],
       "url": "https://raw.githubusercontent.com/yaosongjin/my-tvbox/main/ysc.json",
       "http_status": 200,
-      "elapsed": 0.1514158570000177
+      "elapsed": 0.19826664100000357
     },
     {
       "state": "ready",
@@ -44999,7 +44986,7 @@
       ],
       "url": "https://raw.githubusercontent.com/laukkw/tvbox/main/tvbox.json",
       "http_status": 200,
-      "elapsed": 0.13734398700000838
+      "elapsed": 0.25865351000000203
     },
     {
       "state": "ready",
@@ -45423,7 +45410,7 @@
       ],
       "url": "http://43.163.203.173/tvbox.json",
       "http_status": 200,
-      "elapsed": 0.4034308910000277
+      "elapsed": 0.30465949399999204
     },
     {
       "state": "ready",
@@ -45917,7 +45904,7 @@
       "jars": [],
       "url": "https://raw.githubusercontent.com/z4467/tvbox-config/main/oktv.json",
       "http_status": 200,
-      "elapsed": 0.15767992000002096
+      "elapsed": 0.29410292599999366
     },
     {
       "state": "ready",
@@ -45926,7 +45913,7 @@
           "state": "ok",
           "reason": "JAR and class verified; requires TVBox playback check",
           "key": "点我切源",
-          "name": "片单┃ <Fix AI>",
+          "name": "片单┃ <修复嘟嘟>",
           "type": 3
         },
         {
@@ -46278,14 +46265,14 @@
       "jars": [
         {
           "state": "ok",
-          "url": "https://xiuxiu-pro-new.meitudata.com/posters/cfb8ff9f5389fddb57223e2e1069e17b.jpg",
+          "url": "https://xiuxiu-pro-new.meitudata.com/posters/59a04682429de6802fdea4cebf0d0e76.jpg",
           "reason": "",
-          "md5": "a9d8ba6bf7504911dd5f7ad01f4efad8"
+          "md5": "95f26899d1e3329c032aff66d595eed2"
         }
       ],
       "url": "https://raw.githubusercontent.com/NavyL/tv-sub/main/tv.json",
       "http_status": 200,
-      "elapsed": 0.11862281999998459
+      "elapsed": 0.2993334590000103
     },
     {
       "state": "ready",
@@ -47052,7 +47039,7 @@
       ],
       "url": "https://raw.githubusercontent.com/JRMargin/tvbox-config/main/config.json",
       "http_status": 200,
-      "elapsed": 0.1629911310000125
+      "elapsed": 0.2591809500000011
     },
     {
       "state": "ready",
@@ -47280,21 +47267,21 @@
       "jars": [
         {
           "state": "ok",
-          "url": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg",
+          "url": "http://oss4liview.moji.com/thd_file/2026/12/06/1a22b4445703d74d897dfc2b747172cc.jpg",
           "reason": "",
-          "md5": "0685987f8e4761ac543ab6365cdcf11a"
+          "md5": "3d05302028877115c7469a681efba898"
         },
         {
           "state": "ok",
-          "url": "https://xiuxiu-pro-new.meitudata.com/posters/cfb8ff9f5389fddb57223e2e1069e17b.jpg",
+          "url": "https://xiuxiu-pro-new.meitudata.com/posters/59a04682429de6802fdea4cebf0d0e76.jpg",
           "reason": "",
-          "md5": "a9d8ba6bf7504911dd5f7ad01f4efad8"
+          "md5": "95f26899d1e3329c032aff66d595eed2"
         },
         {
           "state": "ok",
-          "url": "http://w.junce.dpdns.org/pandaQ261201.png",
+          "url": "http://w.junce.dpdns.org/pandaQ261207.png",
           "reason": "",
-          "md5": "5c98ab9adb1c5ae8aecc03749fc007fb"
+          "md5": "c8e0b4be67f595dd956d71d686576a3a"
         },
         {
           "state": "ok",
@@ -47305,7 +47292,7 @@
       ],
       "url": "https://raw.githubusercontent.com/NavyL/tv-sub/main/best.json",
       "http_status": 200,
-      "elapsed": 0.1330786270000317
+      "elapsed": 0.1985701230000103
     },
     {
       "state": "ready",
@@ -48424,8 +48411,8 @@
           "type": 1
         },
         {
-          "state": "invalid",
-          "reason": "API did not return a movie catalog",
+          "state": "unknown",
+          "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
           "key": "feisu",
           "name": "🛰️飞速┃采集",
           "type": 1
@@ -48961,7 +48948,7 @@
       ],
       "url": "https://raw.githubusercontent.com/luoliphysics/TVBOX/main/m.json",
       "http_status": 200,
-      "elapsed": 0.18011432499997682
+      "elapsed": 0.4584889959999998
     },
     {
       "state": "ready",
@@ -49765,8 +49752,8 @@
           "type": 1
         },
         {
-          "state": "ok",
-          "reason": "catalog API responds; playback not verified",
+          "state": "unknown",
+          "reason": "HTTP 502",
           "key": "全民┃影视",
           "name": "全民┃影视",
           "type": 1
@@ -49779,8 +49766,8 @@
           "type": 1
         },
         {
-          "state": "unknown",
-          "reason": "The read operation timed out",
+          "state": "ok",
+          "reason": "catalog API responds; playback not verified",
           "key": "艾旦影视",
           "name": "艾旦影视",
           "type": 1
@@ -49984,7 +49971,7 @@
       ],
       "url": "https://raw.githubusercontent.com/zheng197600/tvbox/main/0820.json",
       "http_status": 200,
-      "elapsed": 0.12900117700002056
+      "elapsed": 0.16915426200000638
     },
     {
       "state": "ready",
@@ -50261,7 +50248,7 @@
       ],
       "url": "https://raw.githubusercontent.com/luoliphysics/TVBOX/main/18a.json",
       "http_status": 200,
-      "elapsed": 0.1723154389999877
+      "elapsed": 0.24449971600000708
     },
     {
       "state": "ready",
@@ -51065,8 +51052,8 @@
           "type": 1
         },
         {
-          "state": "ok",
-          "reason": "catalog API responds; playback not verified",
+          "state": "unknown",
+          "reason": "HTTP 502",
           "key": "全民┃影视",
           "name": "全民┃影视",
           "type": 1
@@ -51079,8 +51066,8 @@
           "type": 1
         },
         {
-          "state": "unknown",
-          "reason": "The read operation timed out",
+          "state": "ok",
+          "reason": "catalog API responds; playback not verified",
           "key": "艾旦影视",
           "name": "艾旦影视",
           "type": 1
@@ -51787,17 +51774,15 @@
       ],
       "url": "https://raw.githubusercontent.com/zheng197600/tvbox/main/0821.json",
       "http_status": 200,
-      "elapsed": 0.15053561199999876
+      "elapsed": 0.2482057630000014
     },
     {
-      "state": "invalid",
-      "sites": [],
-      "ready_count": 0,
-      "site_count": 0,
-      "jars": [],
       "url": "https://raw.githubusercontent.com/simonlin661107/tvbox/main/mix.json",
-      "http_status": 200,
-      "elapsed": 0.14353560199998583
+      "state": "dead",
+      "http_status": 404,
+      "reason": "HTTP 404",
+      "ready_count": 0,
+      "site_count": 0
     },
     {
       "state": "ready",
@@ -52244,7 +52229,7 @@
       ],
       "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/4k.json",
       "http_status": 200,
-      "elapsed": 0.16432250200000453
+      "elapsed": 0.26759023600000376
     },
     {
       "state": "ready",
@@ -52990,7 +52975,7 @@
       ],
       "url": "https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/fish.json",
       "http_status": 200,
-      "elapsed": 0.21752485000001798
+      "elapsed": 0.23007078599999886
     },
     {
       "state": "ready",
@@ -53285,8 +53270,8 @@
         {
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
-          "key": "drpy_js_6V新版[磁]",
-          "name": "磁力 | 6V新版[js]",
+          "key": "6V新版[磁]",
+          "name": "磁力 | 6V新版(JS)",
           "type": 3
         },
         {
@@ -53638,10 +53623,220 @@
           "key": "半日99",
           "name": "半日 • APP",
           "type": 3
+        },
+        {
+          "state": "unknown",
+          "reason": "client-specific JS/Python/plugin interface; not executed",
+          "key": "drpy_js_奇珍异兽",
+          "name": "官源 | 爱奇艺[js]",
+          "type": 3
+        },
+        {
+          "state": "unknown",
+          "reason": "client-specific JS/Python/plugin interface; not executed",
+          "key": "drpy_js_优酷",
+          "name": "官源 | 优酷[js]",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "哔哩",
+          "name": "哔哩",
+          "type": 3
+        },
+        {
+          "state": "unknown",
+          "reason": "client-specific JS/Python/plugin interface; not executed",
+          "key": "bilibili",
+          "name": "🏰┃哔哩哔哩┃🏰",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "哔哩视频",
+          "name": "哔哩 • 视频",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "哔哩哔哩相声",
+          "name": "哔哩 • 相声",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "哔哩哔哩小品",
+          "name": "哔哩 • 小品",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "哔哩哔哩戏曲",
+          "name": "哔哩 • 戏曲",
+          "type": 3
+        },
+        {
+          "state": "unknown",
+          "reason": "client-specific JS/Python/plugin interface; not executed",
+          "key": "drpy_js_哔哩影视",
+          "name": "弹幕 | 哔哩影视[js]",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "MTV",
+          "name": "🎶明星┃MV",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "少儿教育",
+          "name": "📚少儿┃教育",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "小学课堂",
+          "name": "📚小学┃课堂",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "初中课堂",
+          "name": "📚初中┃课堂",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "高中课堂",
+          "name": "📚高中┃课堂",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "Biliych",
+          "name": "🅱哔哔演唱会┃弹幕",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "Bili",
+          "name": "🅱哔哔合集┃弹幕",
+          "type": 3
+        },
+        {
+          "state": "unknown",
+          "reason": "client-specific JS/Python/plugin interface; not executed",
+          "key": "drpy_js_新闪雷",
+          "name": "新闪雷 • MP4[js]",
+          "type": 3
+        },
+        {
+          "state": "unknown",
+          "reason": "client-specific JS/Python/plugin interface; not executed",
+          "key": "drpy_js_看了么",
+          "name": "影视 | 看了么[js]",
+          "type": 3
+        },
+        {
+          "state": "unknown",
+          "reason": "client-specific JS/Python/plugin interface; not executed",
+          "key": "drpy_js_茶杯狐",
+          "name": "茶杯狐 • cupfox.in[js]",
+          "type": 3
+        },
+        {
+          "state": "unknown",
+          "reason": "client-specific JS/Python/plugin interface; not executed",
+          "key": "alist",
+          "name": "网盘 | Alist(JS)",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "酷狗",
+          "name": "音频 | 酷狗",
+          "type": 3
+        },
+        {
+          "state": "unknown",
+          "reason": "client-specific JS/Python/plugin interface; not executed",
+          "key": "斗鱼",
+          "name": "🐟斗鱼┃直播",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "果果短剧",
+          "name": "果果 • 短剧",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "金牌影视",
+          "name": "金牌 • 影视",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "瓜子体育",
+          "name": "瓜子 • 体育",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "咖啡体育",
+          "name": "咖啡 • 体育",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "球通体育",
+          "name": "球通 • 体育",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "多多",
+          "name": "🏀多多┃回放",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "吃瓜",
+          "name": "🏐吃瓜┃看球",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "alllive",
+          "name": "🎮一直播┃直播",
+          "type": 3
         }
       ],
-      "ready_count": 57,
-      "site_count": 92,
+      "ready_count": 78,
+      "site_count": 122,
       "jars": [
         {
           "state": "ok",
@@ -53672,11 +53867,17 @@
           "url": "https://raw.githubusercontent.com/simonlin661107/tvbox/main/basic_refs/jar/h.jar",
           "reason": "",
           "md5": "7c7f42d9ca09fd4e49aae8dceb00c010"
+        },
+        {
+          "state": "ok",
+          "url": "https://raw.githubusercontent.com/simonlin661107/tvbox/main/basic_refs/jar/spider.jar",
+          "reason": "",
+          "md5": "57c11a47cbedc6ff3cd1eea22dad3a86"
         }
       ],
       "url": "https://raw.githubusercontent.com/simonlin661107/tvbox/main/base.json",
       "http_status": 200,
-      "elapsed": 0.22292788099997551
+      "elapsed": 0.33862535300001184
     },
     {
       "state": "ready",
@@ -53699,7 +53900,7 @@
           "state": "ok",
           "reason": "JAR and class verified; requires TVBox playback check",
           "key": "本地",
-          "name": "本机影库 | 12.04-1",
+          "name": "本机影库 | 12.07",
           "type": 3
         },
         {
@@ -53866,22 +54067,8 @@
         {
           "state": "ok",
           "reason": "JAR and class verified; requires TVBox playback check",
-          "key": "未来影视",
-          "name": "来日 | 免扫4K",
-          "type": 3
-        },
-        {
-          "state": "ok",
-          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "一起看影视",
           "name": "共赏 | 免扫4K",
-          "type": 3
-        },
-        {
-          "state": "ok",
-          "reason": "JAR and class verified; requires TVBox playback check",
-          "key": "咕噜",
-          "name": "轱辘 | 免扫4K",
           "type": 3
         },
         {
@@ -54550,19 +54737,19 @@
           "type": 3
         }
       ],
-      "ready_count": 111,
-      "site_count": 124,
+      "ready_count": 109,
+      "site_count": 122,
       "jars": [
         {
           "state": "ok",
-          "url": "https://s1.tuoguanyun.cn/autoupload/f/eix3x/20261204/6Hv5/0X0/easy12.04-1.png",
+          "url": "https://s1.tuoguanyun.cn/autoupload/f/eix3x/20261207/B8TO/0X0/easy12.07.png",
           "reason": "",
-          "md5": "7fe13e6e31e889c885651c7b4327fc89"
+          "md5": "71e481c39571b5d6ffa5b913a502e120"
         }
       ],
       "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/easy.json",
       "http_status": 200,
-      "elapsed": 0.1588557339999852
+      "elapsed": 0.22585197700000492
     },
     {
       "state": "ready",
@@ -54858,7 +55045,7 @@
           "state": "invalid",
           "reason": "spider class missing: NewDouBanGuard",
           "key": "Doubanaaaa",
-          "name": "🐮【更新日期:20261205】🐮",
+          "name": "🐮【更新日期:20261206】🐮",
           "type": 3
         },
         {
@@ -56661,8 +56848,8 @@
           "type": 1
         },
         {
-          "state": "invalid",
-          "reason": "API did not return a movie catalog",
+          "state": "unknown",
+          "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
           "key": "feisu",
           "name": "🛰️飞速┃采集",
           "type": 1
@@ -58555,7 +58742,7 @@
       ],
       "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json",
       "http_status": 200,
-      "elapsed": 0.16867614899996397
+      "elapsed": 0.214944083000006
     },
     {
       "url": "https://raw.githubusercontent.com/qingb188/tvbox/main/tvbox-app-premium-v5.json",
@@ -58760,7 +58947,7 @@
       ],
       "url": "https://raw.githubusercontent.com/gaijinxiang/wmz-five-src/main/index.json",
       "http_status": 200,
-      "elapsed": 0.14707980999997972
+      "elapsed": 0.22346727700001168
     },
     {
       "url": "https://raw.githubusercontent.com/qingb188/tvbox/main/tvbox-app-premium-v5.2.json",
@@ -58774,8 +58961,8 @@
       "state": "unknown",
       "sites": [
         {
-          "state": "invalid",
-          "reason": "spider class missing: Config",
+          "state": "unknown",
+          "reason": "HTTP 403",
           "key": "配置中心",
           "name": "📥网盘丨配置中心（百度登录）",
           "type": 3
@@ -58799,15 +58986,14 @@
       "site_count": 3,
       "jars": [
         {
-          "state": "ok",
+          "state": "unknown",
           "url": "https://aka.doubaocdn.com/s/7oD92j0wZO",
-          "reason": "",
-          "md5": "ff1c89514fb68f52e6c382752220189e"
+          "reason": "HTTP 403"
         }
       ],
       "url": "https://raw.githubusercontent.com/gaijinxiang/wmz-five-src/main/config.json",
       "http_status": 200,
-      "elapsed": 0.27226955499997985
+      "elapsed": 0.1893529630000046
     },
     {
       "state": "ready",
@@ -59028,7 +59214,7 @@
       ],
       "url": "https://raw.githubusercontent.com/qingb188/tvbox/main/tvbox-app-premium-v5.3.json",
       "http_status": 200,
-      "elapsed": 0.1337771009999642
+      "elapsed": 0.16686024000000543
     },
     {
       "state": "ready",
@@ -59270,7 +59456,7 @@
       ],
       "url": "https://raw.githubusercontent.com/ylfeng-tvbox/tgmusic/main/tvbox.json",
       "http_status": 200,
-      "elapsed": 0.16200903100002506
+      "elapsed": 0.2675859100000082
     },
     {
       "state": "ready",
@@ -59284,16 +59470,16 @@
         },
         {
           "state": "ok",
-          "reason": "XML catalog responds; playback not verified",
-          "key": "s5384b8a8",
-          "name": "巨量资源网",
-          "type": 0
+          "reason": "catalog API responds; playback not verified",
+          "key": "360资源",
+          "name": "360 采集",
+          "type": 1
         },
         {
           "state": "ok",
           "reason": "catalog API responds; playback not verified",
-          "key": "src109",
-          "name": "量子 资源",
+          "key": "src522",
+          "name": "360资源ZZ",
           "type": 1
         },
         {
@@ -59313,16 +59499,23 @@
         {
           "state": "ok",
           "reason": "catalog API responds; playback not verified",
-          "key": "src269",
-          "name": "360资源",
+          "key": "src569",
+          "name": "天涯API",
           "type": 1
         },
         {
           "state": "ok",
-          "reason": "XML catalog responds; playback not verified",
-          "key": "src383",
-          "name": "魔都动漫资源采集网采集接口",
-          "type": 0
+          "reason": "catalog API responds; playback not verified",
+          "key": "src107",
+          "name": "淘片 采集",
+          "type": 1
+        },
+        {
+          "state": "ok",
+          "reason": "catalog API responds; playback not verified",
+          "key": "src484",
+          "name": "魔都资源",
+          "type": 1
         },
         {
           "state": "ok",
@@ -59334,29 +59527,50 @@
         {
           "state": "ok",
           "reason": "catalog API responds; playback not verified",
-          "key": "src268",
-          "name": "U酷资源",
+          "key": "src109",
+          "name": "量子 资源",
           "type": 1
         },
         {
           "state": "ok",
           "reason": "XML catalog responds; playback not verified",
-          "key": "s9146adfa",
-          "name": "360zy",
+          "key": "src588",
+          "name": "U酷影视",
           "type": 0
         },
         {
           "state": "ok",
           "reason": "catalog API responds; playback not verified",
+          "key": "src583",
+          "name": "索尼资源",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
           "key": "src585",
           "name": "牛牛影视",
           "type": 1
         },
         {
-          "state": "ok",
-          "reason": "catalog API responds; playback not verified",
-          "key": "src598",
-          "name": "麒麟 影音",
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "src499",
+          "name": "速播 资源",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "s5384b8a8",
+          "name": "巨量资源网",
+          "type": 0
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "src581",
+          "name": "樱花资源",
           "type": 1
         },
         {
@@ -59445,7 +59659,7 @@
         }
       ],
       "ready_count": 23,
-      "site_count": 24,
+      "site_count": 28,
       "jars": [
         {
           "state": "ok",
@@ -59462,7 +59676,7 @@
       ],
       "url": "https://raw.githubusercontent.com/wjs1987/tvbox-auto/main/kids.json",
       "http_status": 200,
-      "elapsed": 0.14249457200003235
+      "elapsed": 0.19064492399999722
     },
     {
       "url": "https://raw.githubusercontent.com/ZerooTTwo/tvbox-ysc-config/main/output/4k.json",
@@ -59484,23 +59698,51 @@
         },
         {
           "state": "ok",
-          "reason": "XML catalog responds; playback not verified",
-          "key": "s5384b8a8",
-          "name": "巨量资源网",
-          "type": 0
-        },
-        {
-          "state": "ok",
           "reason": "catalog API responds; playback not verified",
-          "key": "src109",
-          "name": "量子 资源",
+          "key": "360资源",
+          "name": "360 采集",
           "type": 1
         },
         {
           "state": "ok",
           "reason": "XML catalog responds; playback not verified",
-          "key": "src515",
-          "name": "成人01",
+          "key": "s7a54afad",
+          "name": "爱奇艺资源站采集接口",
+          "type": 0
+        },
+        {
+          "state": "ok",
+          "reason": "catalog API responds; playback not verified",
+          "key": "src522",
+          "name": "360资源ZZ",
+          "type": 1
+        },
+        {
+          "state": "ok",
+          "reason": "XML catalog responds; playback not verified",
+          "key": "src360",
+          "name": "杏吧资源站采集接口",
+          "type": 0
+        },
+        {
+          "state": "ok",
+          "reason": "XML catalog responds; playback not verified",
+          "key": "sdf9da9d1",
+          "name": "百度",
+          "type": 0
+        },
+        {
+          "state": "ok",
+          "reason": "catalog API responds; playback not verified",
+          "key": "src496",
+          "name": "鸡坤 采集",
+          "type": 1
+        },
+        {
+          "state": "ok",
+          "reason": "XML catalog responds; playback not verified",
+          "key": "src393",
+          "name": "CK资源采集接口",
           "type": 0
         },
         {
@@ -59508,6 +59750,13 @@
           "reason": "catalog API responds; playback not verified",
           "key": "src115",
           "name": "火狐采集",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "HTTP 523",
+          "key": "src346",
+          "name": "黄色仓库",
           "type": 1
         },
         {
@@ -59525,36 +59774,15 @@
           "type": 1
         },
         {
-          "state": "ok",
-          "reason": "catalog API responds; playback not verified",
-          "key": "src398",
-          "name": "深林",
-          "type": 1
-        },
-        {
-          "state": "ok",
-          "reason": "XML catalog responds; playback not verified",
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
           "key": "src378",
           "name": "155资源站采集接口",
           "type": 0
         },
         {
-          "state": "ok",
-          "reason": "catalog API responds; playback not verified",
-          "key": "src269",
-          "name": "360资源",
-          "type": 1
-        },
-        {
-          "state": "ok",
-          "reason": "XML catalog responds; playback not verified",
-          "key": "src383",
-          "name": "魔都动漫资源采集网采集接口",
-          "type": 0
-        },
-        {
-          "state": "ok",
-          "reason": "catalog API responds; playback not verified",
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
           "key": "番号资源",
           "name": "番号资源(卡切)",
           "type": 1
@@ -59562,44 +59790,16 @@
         {
           "state": "unknown",
           "reason": "catalog inspection budget exhausted",
-          "key": "src228",
-          "name": "影视 天涯",
+          "key": "src569",
+          "name": "天涯API",
           "type": 1
         },
         {
           "state": "unknown",
           "reason": "catalog inspection budget exhausted",
-          "key": "src268",
-          "name": "U酷资源",
+          "key": "src107",
+          "name": "淘片 采集",
           "type": 1
-        },
-        {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
-          "key": "src311",
-          "name": "大奶子资源",
-          "type": 1
-        },
-        {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
-          "key": "src504",
-          "name": "魔都资源",
-          "type": 1
-        },
-        {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
-          "key": "魔都资源",
-          "name": "魔都 动漫",
-          "type": 1
-        },
-        {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
-          "key": "s9146adfa",
-          "name": "360zy",
-          "type": 0
         },
         {
           "state": "unknown",
@@ -59611,15 +59811,15 @@
         {
           "state": "unknown",
           "reason": "catalog inspection budget exhausted",
-          "key": "src588",
-          "name": "U酷影视",
+          "key": "src591",
+          "name": "非凡影视",
           "type": 0
         },
         {
           "state": "unknown",
           "reason": "catalog inspection budget exhausted",
-          "key": "src508",
-          "name": "奥斯卡 采集",
+          "key": "s0ee01b97",
+          "name": "爱奇艺资源",
           "type": 1
         },
         {
@@ -59632,9 +59832,128 @@
         {
           "state": "unknown",
           "reason": "catalog inspection budget exhausted",
-          "key": "360资源",
-          "name": "360 采集",
+          "key": "s9146adfa",
+          "name": "360zy",
+          "type": 0
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "src490",
+          "name": "360资源",
           "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "src515",
+          "name": "成人01",
+          "type": 0
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "src540",
+          "name": "天涯资源",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "src484",
+          "name": "魔都资源",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "src228",
+          "name": "影视 天涯",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "src109",
+          "name": "量子 资源",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "src311",
+          "name": "大奶子资源",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "src390",
+          "name": "爱坤联盟资源网采集接口",
+          "type": 0
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "src588",
+          "name": "U酷影视",
+          "type": 0
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "src391",
+          "name": "奥斯卡资源API采集接口大全",
+          "type": 0
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "src508",
+          "name": "奥斯卡 采集",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "src516",
+          "name": "大地av",
+          "type": 0
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "src398",
+          "name": "深林",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "魔都资源",
+          "name": "魔都 动漫",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "src356",
+          "name": "天涯影视资源网采集接口",
+          "type": 0
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "src583",
+          "name": "索尼资源",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "src383",
+          "name": "魔都动漫资源采集网采集接口",
+          "type": 0
         },
         {
           "state": "unknown",
@@ -59646,8 +59965,29 @@
         {
           "state": "unknown",
           "reason": "catalog inspection budget exhausted",
-          "key": "src598",
-          "name": "麒麟 影音",
+          "key": "src499",
+          "name": "速播 资源",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "s5384b8a8",
+          "name": "巨量资源网",
+          "type": 0
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "红牛资源",
+          "name": "红牛资源",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "src581",
+          "name": "樱花资源",
           "type": 1
         },
         {
@@ -60052,23 +60392,16 @@
         {
           "state": "unknown",
           "reason": "catalog inspection budget exhausted",
-          "key": "src591",
-          "name": "非凡影视",
-          "type": 0
-        },
-        {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
-          "key": "src499",
-          "name": "速播 资源",
+          "key": "src494",
+          "name": "光速 采集",
           "type": 1
         },
         {
           "state": "unknown",
           "reason": "catalog inspection budget exhausted",
-          "key": "src390",
-          "name": "爱坤联盟资源网采集接口",
-          "type": 0
+          "key": "src598",
+          "name": "麒麟 影音",
+          "type": 1
         },
         {
           "state": "unknown",
@@ -60080,23 +60413,9 @@
         {
           "state": "unknown",
           "reason": "catalog inspection budget exhausted",
-          "key": "红牛资源",
-          "name": "红牛资源",
+          "key": "巨量",
+          "name": "巨量 影视",
           "type": 1
-        },
-        {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
-          "key": "src583",
-          "name": "索尼资源",
-          "type": 1
-        },
-        {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
-          "key": "src356",
-          "name": "天涯影视资源网采集接口",
-          "type": 0
         },
         {
           "state": "unknown",
@@ -60115,48 +60434,6 @@
         {
           "state": "unknown",
           "reason": "catalog inspection budget exhausted",
-          "key": "src230",
-          "name": "百度",
-          "type": 0
-        },
-        {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
-          "key": "src494",
-          "name": "光速 采集",
-          "type": 1
-        },
-        {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
-          "key": "src496",
-          "name": "鸡坤 采集",
-          "type": 1
-        },
-        {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
-          "key": "src522",
-          "name": "360资源ZZ",
-          "type": 1
-        },
-        {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
-          "key": "src391",
-          "name": "奥斯卡资源API采集接口大全",
-          "type": 0
-        },
-        {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
-          "key": "s291f2543",
-          "name": "黄色仓库",
-          "type": 1
-        },
-        {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
           "key": "src362",
           "name": "黄色仓库资源采集网采集接口",
           "type": 0
@@ -60164,75 +60441,12 @@
         {
           "state": "unknown",
           "reason": "catalog inspection budget exhausted",
-          "key": "巨量",
-          "name": "巨量 影视",
-          "type": 1
-        },
-        {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
-          "key": "src516",
-          "name": "大地av",
-          "type": 0
-        },
-        {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
-          "key": "src360",
-          "name": "杏吧资源站采集接口",
-          "type": 0
-        },
-        {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
-          "key": "src569",
-          "name": "天涯API",
-          "type": 1
-        },
-        {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
-          "key": "src540",
-          "name": "天涯资源",
-          "type": 1
-        },
-        {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
           "key": "src229",
           "name": "影视 非凡[直连]",
           "type": 0
-        },
-        {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
-          "key": "src107",
-          "name": "淘片 采集",
-          "type": 1
-        },
-        {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
-          "key": "src393",
-          "name": "CK资源采集接口",
-          "type": 0
-        },
-        {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
-          "key": "s7a54afad",
-          "name": "爱奇艺资源站采集接口",
-          "type": 0
-        },
-        {
-          "state": "unknown",
-          "reason": "catalog inspection budget exhausted",
-          "key": "src305",
-          "name": "爱奇艺资源",
-          "type": 1
         }
       ],
-      "ready_count": 64,
+      "ready_count": 63,
       "site_count": 108,
       "jars": [
         {
@@ -60255,7 +60469,7 @@
       ],
       "url": "https://raw.githubusercontent.com/wjs1987/tvbox-auto/main/latest.json",
       "http_status": 200,
-      "elapsed": 0.17041728700002068
+      "elapsed": 0.19899889100000223
     },
     {
       "url": "https://raw.githubusercontent.com/ZerooTTwo/tvbox-ysc-config/main/output/ouge.json",
@@ -60757,7 +60971,7 @@
       ],
       "url": "https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/hccx.json",
       "http_status": 200,
-      "elapsed": 0.12439416600000186
+      "elapsed": 0.2784413229999956
     },
     {
       "state": "ready",
@@ -61113,12 +61327,12 @@
           "state": "invalid",
           "url": "https://qist.wyfc.qzz.io/jar/fan.txt",
           "reason": "JAR MD5 mismatch",
-          "md5": "a9d8ba6bf7504911dd5f7ad01f4efad8"
+          "md5": "95f26899d1e3329c032aff66d595eed2"
         }
       ],
       "url": "https://raw.githubusercontent.com/djzcy5jzwn-arch/TVBOX/main/tv.json",
       "http_status": 200,
-      "elapsed": 0.14574779899999157
+      "elapsed": 0.25355707200000666
     },
     {
       "state": "ready",
@@ -61565,7 +61779,7 @@
       ],
       "url": "https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/4k.json",
       "http_status": 200,
-      "elapsed": 0.1640105150000295
+      "elapsed": 0.17336545599999909
     },
     {
       "state": "ready",
@@ -61574,7 +61788,7 @@
           "state": "ok",
           "reason": "catalog API responds; playback not verified",
           "key": "红牛纪录片",
-          "name": "红牛纪录片·纪录片2497",
+          "name": "红牛纪录片·纪录片2498",
           "type": 1
         },
         {
@@ -61597,7 +61811,7 @@
       "jars": [],
       "url": "https://raw.githubusercontent.com/junhong044/tvbox-ysc-config/main/output/doc.json",
       "http_status": 200,
-      "elapsed": 0.13987866999997323
+      "elapsed": 0.20148290800000268
     },
     {
       "state": "unknown",
@@ -61731,7 +61945,7 @@
       ],
       "url": "https://raw.githubusercontent.com/hong992012/tvbox-config/master/config.json",
       "http_status": 200,
-      "elapsed": 0.14937326199998324
+      "elapsed": 0.2453306210000079
     },
     {
       "state": "ready",
@@ -62351,7 +62565,7 @@
       ],
       "url": "https://raw.githubusercontent.com/58285474/tvbox/main/output/aowu.json",
       "http_status": 200,
-      "elapsed": 0.12489616200002729
+      "elapsed": 0.23748350200000345
     },
     {
       "state": "ready",
@@ -62429,6 +62643,13 @@
         {
           "state": "ok",
           "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "WexAiGuLu",
+          "name": "💥咕噜┃秒播💥",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
           "key": "WexAiDuBoKu",
           "name": "💥独播┃秒播💥",
           "type": 3
@@ -62459,6 +62680,20 @@
           "reason": "JAR and class verified; requires TVBox playback check",
           "key": "賤賤",
           "name": "💥贱片┃秒播💥",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "WexAiPingGuo",
+          "name": "💥苹果┃秒播💥",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "WexAiJuZhi",
+          "name": "💥橘汁┃秒播💥",
           "type": 3
         },
         {
@@ -62637,19 +62872,19 @@
           "type": 3
         }
       ],
-      "ready_count": 40,
-      "site_count": 40,
+      "ready_count": 43,
+      "site_count": 43,
       "jars": [
         {
           "state": "ok",
-          "url": "http://oss4liview.moji.com/thd_file/2026/11/27/0213f017ffc1b0ffc289883771ca2c5a.jpg",
+          "url": "http://oss4liview.moji.com/thd_file/2026/12/06/1a22b4445703d74d897dfc2b747172cc.jpg",
           "reason": "",
-          "md5": "231915407140da7d4319728bf4266174"
+          "md5": "3d05302028877115c7469a681efba898"
         }
       ],
       "url": "https://raw.githubusercontent.com/fengzhiku123/ysc-api/main/tvbox.json",
       "http_status": 200,
-      "elapsed": 0.15153361900001983
+      "elapsed": 0.18098760399999492
     },
     {
       "state": "ready",
@@ -62662,17 +62897,17 @@
           "type": 3
         },
         {
-          "state": "ok",
-          "reason": "JAR and class verified; requires TVBox playback check",
-          "key": "AGE动漫_2",
-          "name": "AGE动漫_2",
+          "state": "unknown",
+          "reason": "client-specific JS/Python/plugin interface; not executed",
+          "key": "APP99",
+          "name": "半日闲",
           "type": 3
         },
         {
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
-          "key": "APP99",
-          "name": "APP99",
+          "key": "爱美剧",
+          "name": "爱美剧",
           "type": 3
         },
         {
@@ -62686,14 +62921,7 @@
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
           "key": "北漂",
-          "name": "北漂",
-          "type": 3
-        },
-        {
-          "state": "unknown",
-          "reason": "client-specific JS/Python/plugin interface; not executed",
-          "key": "布布",
-          "name": "布布",
+          "name": "📚白嫖鸭",
           "type": 3
         },
         {
@@ -62711,13 +62939,6 @@
           "type": 3
         },
         {
-          "state": "ok",
-          "reason": "JAR and class verified; requires TVBox playback check",
-          "key": "动漫巴士_2",
-          "name": "动漫巴士_2",
-          "type": 3
-        },
-        {
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
           "key": "懂片帝",
@@ -62728,7 +62949,7 @@
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
           "key": "豆播AI",
-          "name": "豆播AI",
+          "name": "📚搜剧",
           "type": 3
         },
         {
@@ -62742,63 +62963,49 @@
           "state": "ok",
           "reason": "JAR and class verified; requires TVBox playback check",
           "key": "分享蝴蝶",
-          "name": "分享蝴蝶",
+          "name": "📚蝴蝶",
           "type": 3
         },
         {
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
           "key": "分享蓝鹰",
-          "name": "分享蓝鹰",
+          "name": "📚蓝鹰",
           "type": 3
         },
         {
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
           "key": "分享联盟",
-          "name": "分享联盟",
+          "name": "📚联盟",
           "type": 3
         },
         {
           "state": "ok",
           "reason": "JAR and class verified; requires TVBox playback check",
           "key": "分享柠檬",
-          "name": "分享柠檬",
+          "name": "📚柠檬",
           "type": 3
         },
         {
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
-          "key": "分享皮皮",
-          "name": "分享皮皮",
+          "key": "皮皮虾",
+          "name": "📚皮皮虾",
           "type": 3
         },
         {
           "state": "ok",
           "reason": "XML catalog responds; playback not verified",
           "key": "分享异果",
-          "name": "分享异果",
+          "name": "异果资源",
           "type": 0
-        },
-        {
-          "state": "unknown",
-          "reason": "client-specific JS/Python/plugin interface; not executed",
-          "key": "分享者全看",
-          "name": "分享者全看",
-          "type": 3
         },
         {
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
           "key": "高清点播",
           "name": "高清点播",
-          "type": 3
-        },
-        {
-          "state": "unknown",
-          "reason": "client-specific JS/Python/plugin interface; not executed",
-          "key": "咕噜咕噜",
-          "name": "咕噜咕噜",
           "type": 3
         },
         {
@@ -62812,7 +63019,7 @@
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
           "key": "河豚",
-          "name": "河豚",
+          "name": "📚河豚",
           "type": 3
         },
         {
@@ -62826,14 +63033,14 @@
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
           "key": "橘汁视频",
-          "name": "橘汁视频",
+          "name": "📚橘汁视频",
           "type": 3
         },
         {
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
           "key": "开端影视",
-          "name": "开端影视",
+          "name": "📚开端影视",
           "type": 3
         },
         {
@@ -62847,28 +63054,28 @@
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
           "key": "看客TV",
-          "name": "看客TV",
+          "name": "📚看客TV",
           "type": 3
         },
         {
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
-          "key": "洛雪",
-          "name": "洛雪",
+          "key": "洛雪TV",
+          "name": "📚洛雪TV",
           "type": 3
         },
         {
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
           "key": "美剧侠",
-          "name": "美剧侠",
+          "name": "📚美剧侠",
           "type": 3
         },
         {
           "state": "ok",
           "reason": "catalog API responds; playback not verified",
           "key": "魔都影视",
-          "name": "魔都影视",
+          "name": "魔都资源",
           "type": 1
         },
         {
@@ -62889,7 +63096,7 @@
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
           "key": "企鹅",
-          "name": "企鹅",
+          "name": "腾讯视频",
           "type": 3
         },
         {
@@ -62903,14 +63110,14 @@
           "state": "ok",
           "reason": "catalog API responds; playback not verified",
           "key": "三六零",
-          "name": "三六零",
+          "name": "360资源",
           "type": 1
         },
         {
           "state": "ok",
           "reason": "JAR and class verified; requires TVBox playback check",
           "key": "骚火电影VIP",
-          "name": "骚火电影VIP",
+          "name": "骚火电影",
           "type": 3
         },
         {
@@ -62924,21 +63131,21 @@
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
           "key": "我的哔哩影视",
-          "name": "我的哔哩影视",
+          "name": "哔哩哔哩",
           "type": 3
         },
         {
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
-          "key": "小鹿",
-          "name": "小鹿",
+          "key": "小鹿快看",
+          "name": "📚小鹿快看",
           "type": 3
         },
         {
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
           "key": "小苹果",
-          "name": "小苹果",
+          "name": "📚小苹果",
           "type": 3
         },
         {
@@ -62951,72 +63158,59 @@
         {
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
-          "key": "云朵",
-          "name": "云朵",
+          "key": "华谊影视",
+          "name": "📚华谊",
           "type": 3
         },
         {
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
-          "key": "📚华谊影视",
-          "name": "📚华谊影视",
-          "type": 3
-        },
-        {
-          "state": "unknown",
-          "reason": "client-specific JS/Python/plugin interface; not executed",
-          "key": "📚米诺4K",
+          "key": "米诺4K",
           "name": "📚米诺4K",
           "type": 3
         },
         {
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
-          "key": "📚牛牛视频",
+          "key": "牛牛视频",
           "name": "📚牛牛视频",
           "type": 3
         },
         {
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
-          "key": "📚山有木兮",
-          "name": "📚山有木兮",
+          "key": "山有木兮",
+          "name": "山有木兮",
           "type": 3
         },
         {
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
-          "key": "📚歪比巴卜",
-          "name": "📚歪比巴卜",
+          "key": "歪比巴卜",
+          "name": "歪比巴卜",
           "type": 3
         },
         {
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
-          "key": "📚稀饭聚合",
+          "key": "稀饭聚合",
           "name": "📚稀饭聚合",
           "type": 3
         },
         {
           "state": "unknown",
           "reason": "client-specific JS/Python/plugin interface; not executed",
-          "key": "📚影探4K",
-          "name": "📚影探4K",
+          "key": "布布追剧",
+          "name": "布布追剧",
           "type": 3
         }
       ],
-      "ready_count": 11,
-      "site_count": 50,
+      "ready_count": 9,
+      "site_count": 45,
       "jars": [
         {
           "state": "ok",
           "url": "https://v6.gh-proxy.org/https://github.com/xyq254245/xyqonlinerule/blob/main/custom_spider.jar",
-          "reason": "",
-          "md5": "eed040a6247f375adbff7ec181f8e0d6"
-        },
-        {
-          "state": "ok",
-          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar",
           "reason": "",
           "md5": "eed040a6247f375adbff7ec181f8e0d6"
         },
@@ -63031,11 +63225,17 @@
           "url": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/jar/fxz250711.jar",
           "reason": "",
           "md5": "9ab53f593c034c2b80cdc9f4c785a6f3"
+        },
+        {
+          "state": "ok",
+          "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar",
+          "reason": "",
+          "md5": "eed040a6247f375adbff7ec181f8e0d6"
         }
       ],
       "url": "https://raw.githubusercontent.com/wangjiewangjie/TVBox/main/tvbox-merged.json",
       "http_status": 200,
-      "elapsed": 0.1455377350000049
+      "elapsed": 0.18022383600001035
     },
     {
       "state": "ready",
@@ -63417,7 +63617,7 @@
       ],
       "url": "https://raw.githubusercontent.com/fengzhiku123/ysc-api/main/fongmi.json",
       "http_status": 200,
-      "elapsed": 0.15630447600000252
+      "elapsed": 0.23675958399999786
     },
     {
       "state": "ready",
@@ -63470,7 +63670,7 @@
       "jars": [],
       "url": "https://raw.githubusercontent.com/royzhu36/TVBoxConfig/main/tvbox.json",
       "http_status": 200,
-      "elapsed": 0.19206107299999076
+      "elapsed": 0.21952225200000441
     },
     {
       "state": "ready",
@@ -63490,8 +63690,8 @@
           "type": 1
         },
         {
-          "state": "invalid",
-          "reason": "API did not return a movie catalog",
+          "state": "unknown",
+          "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
           "key": "feisu",
           "name": "🛰️飞速┃采集",
           "type": 1
@@ -63558,7 +63758,7 @@
       "jars": [],
       "url": "https://raw.githubusercontent.com/chj0168/tvbox-config/main/vod.json",
       "http_status": 200,
-      "elapsed": 0.12005459099998461
+      "elapsed": 0.21305573200000083
     },
     {
       "state": "ready",
@@ -64304,201 +64504,7 @@
       ],
       "url": "https://raw.githubusercontent.com/Alianbye/tvbox/main/config.json",
       "http_status": 200,
-      "elapsed": 0.18915607599996065
-    },
-    {
-      "state": "invalid",
-      "reason": "sites must be a list",
-      "sites": [],
-      "ready_count": 0,
-      "url": "https://raw.githubusercontent.com/hkuc/tvbox-config/main/tv/1/urls.json",
-      "http_status": 200,
-      "elapsed": 0.16223834400000214
-    },
-    {
-      "url": "https://raw.githubusercontent.com/tv51818/TVbox/master/config.json",
-      "state": "dead",
-      "http_status": 404,
-      "reason": "HTTP 404",
-      "ready_count": 0,
-      "site_count": 0
-    },
-    {
-      "url": "https://raw.githubusercontent.com/tv51818/My-TV/main/ok.json",
-      "state": "dead",
-      "http_status": 404,
-      "reason": "HTTP 404",
-      "ready_count": 0,
-      "site_count": 0
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Newtxin/TVBoxSource/main/config.json",
-      "state": "dead",
-      "http_status": 404,
-      "reason": "HTTP 404",
-      "ready_count": 0,
-      "site_count": 0
-    },
-    {
-      "url": "https://raw.githubusercontent.com/wuxierj/TVBox/main/config.json",
-      "state": "dead",
-      "http_status": 404,
-      "reason": "HTTP 404",
-      "ready_count": 0,
-      "site_count": 0
-    },
-    {
-      "url": "https://raw.githubusercontent.com/scovis/TVBox/main/config.json",
-      "state": "dead",
-      "http_status": 404,
-      "reason": "HTTP 404",
-      "ready_count": 0,
-      "site_count": 0
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Zhou-Li-Bin/Tvbox-QingNing/main/config.json",
-      "state": "dead",
-      "http_status": 404,
-      "reason": "HTTP 404",
-      "ready_count": 0,
-      "site_count": 0
-    },
-    {
-      "state": "invalid",
-      "reason": "sites must be a list",
-      "sites": [],
-      "ready_count": 0,
-      "url": "https://raw.githubusercontent.com/xfhgzxf/79884/main/live.json",
-      "http_status": 200,
-      "elapsed": 0.14407228999999688
-    },
-    {
-      "state": "invalid",
-      "reason": "sites must be a list",
-      "sites": [],
-      "ready_count": 0,
-      "url": "https://raw.githubusercontent.com/H-M0225/tvbox-update/main/latest.json",
-      "http_status": 200,
-      "elapsed": 0.10682394200000545
-    },
-    {
-      "state": "invalid",
-      "reason": "sites must be a list",
-      "sites": [],
-      "ready_count": 0,
-      "url": "https://raw.githubusercontent.com/fe-spark/EcoHub/main/web/tsconfig.json",
-      "http_status": 200,
-      "elapsed": 0.1341467589999752
-    },
-    {
-      "state": "invalid",
-      "reason": "sites must be a list",
-      "sites": [],
-      "ready_count": 0,
-      "url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/Bili.json",
-      "http_status": 200,
-      "elapsed": 0.1371184509999921
-    },
-    {
-      "state": "invalid",
-      "reason": "invalid TVBox config",
-      "ready_count": 0,
-      "site_count": 0,
-      "url": "https://raw.githubusercontent.com/hkuc/tvbox-config/main/url.json",
-      "http_status": 200,
-      "elapsed": 0.14881765699999505
-    },
-    {
-      "url": "https://raw.githubusercontent.com/tv51818/TVbox/master/ok.json",
-      "state": "dead",
-      "http_status": 404,
-      "reason": "HTTP 404",
-      "ready_count": 0,
-      "site_count": 0
-    },
-    {
-      "url": "https://raw.githubusercontent.com/tv51818/My-TV/main/config.json",
-      "state": "dead",
-      "http_status": 404,
-      "reason": "HTTP 404",
-      "ready_count": 0,
-      "site_count": 0
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Newtxin/TVBoxSource/main/tvbox.json",
-      "state": "dead",
-      "http_status": 404,
-      "reason": "HTTP 404",
-      "ready_count": 0,
-      "site_count": 0
-    },
-    {
-      "state": "invalid",
-      "reason": "sites must be a list",
-      "sites": [],
-      "ready_count": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/wxrjck/-YSC-/refs/heads/main/wx.json",
-      "http_status": 200,
-      "elapsed": 0.16761465400003317
-    },
-    {
-      "url": "https://raw.githubusercontent.com/scovis/TVBox/main/tvbox.json",
-      "state": "dead",
-      "http_status": 404,
-      "reason": "HTTP 404",
-      "ready_count": 0,
-      "site_count": 0
-    },
-    {
-      "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/maoystv/6/main/000.json",
-      "state": "unknown",
-      "http_status": 0,
-      "reason": "<urlopen error [Errno -2] Name or service not known>",
-      "ready_count": 0,
-      "site_count": 0
-    },
-    {
-      "state": "invalid",
-      "reason": "sites must be a list",
-      "sites": [],
-      "ready_count": 0,
-      "url": "https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/all.json",
-      "http_status": 200,
-      "elapsed": 0.10846696099997644
-    },
-    {
-      "state": "invalid",
-      "reason": "sites must be a list",
-      "sites": [],
-      "ready_count": 0,
-      "url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json",
-      "http_status": 200,
-      "elapsed": 0.105059271000016
-    },
-    {
-      "url": "http://xxx.com/tvbox.json",
-      "state": "dead",
-      "http_status": 404,
-      "reason": "HTTP 404",
-      "ready_count": 0,
-      "site_count": 0
-    },
-    {
-      "state": "invalid",
-      "reason": "sites must be a list",
-      "sites": [],
-      "ready_count": 0,
-      "url": "https://raw.githubusercontent.com/Newtxin/TVBoxSource/main/%E8%87%AA%E7%94%A8%E5%A4%9A%E4%BB%93.json",
-      "http_status": 200,
-      "elapsed": 0.12931803399999353
-    },
-    {
-      "url": "https://git.acwing.com/shhentu/lzxw/-/raw/main/Monster.json",
-      "state": "unknown",
-      "http_status": 403,
-      "reason": "HTTP 403",
-      "ready_count": 0,
-      "site_count": 0
+      "elapsed": 0.3637604230000022
     },
     {
       "state": "ready",
@@ -64859,7 +64865,7 @@
       ],
       "url": "https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/fty.json",
       "http_status": 200,
-      "elapsed": 0.12666948899999397
+      "elapsed": 0.24102807099998813
     },
     {
       "state": "ready",
@@ -68507,7 +68513,7 @@
       ],
       "url": "https://raw.githubusercontent.com/Inliang/tvbox/main/zijian-full.json",
       "http_status": 200,
-      "elapsed": 0.20951287700000876
+      "elapsed": 0.23331420299999195
     },
     {
       "state": "ready",
@@ -70604,20 +70610,841 @@
       ],
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/js.json",
       "http_status": 200,
-      "elapsed": 0.161060697000039
+      "elapsed": 0.242371157000008
     },
     {
       "state": "invalid",
       "reason": "sites must be a list",
       "sites": [],
       "ready_count": 0,
-      "url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/%E5%86%9C%E6%B0%91%E5%BD%B1%E8%A7%86.json",
+      "url": "https://raw.githubusercontent.com/hkuc/tvbox-config/main/tv/1/urls.json",
       "http_status": 200,
-      "elapsed": 0.11584254500002089
+      "elapsed": 0.2176570199999901
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tv51818/TVbox/master/config.json",
+      "state": "dead",
+      "http_status": 404,
+      "reason": "HTTP 404",
+      "ready_count": 0,
+      "site_count": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tv51818/My-TV/main/ok.json",
+      "state": "dead",
+      "http_status": 404,
+      "reason": "HTTP 404",
+      "ready_count": 0,
+      "site_count": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Newtxin/TVBoxSource/main/config.json",
+      "state": "dead",
+      "http_status": 404,
+      "reason": "HTTP 404",
+      "ready_count": 0,
+      "site_count": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wuxierj/TVBox/main/config.json",
+      "state": "dead",
+      "http_status": 404,
+      "reason": "HTTP 404",
+      "ready_count": 0,
+      "site_count": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/scovis/TVBox/main/config.json",
+      "state": "dead",
+      "http_status": 404,
+      "reason": "HTTP 404",
+      "ready_count": 0,
+      "site_count": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Zhou-Li-Bin/Tvbox-QingNing/main/config.json",
+      "state": "dead",
+      "http_status": 404,
+      "reason": "HTTP 404",
+      "ready_count": 0,
+      "site_count": 0
+    },
+    {
+      "state": "invalid",
+      "reason": "sites must be a list",
+      "sites": [],
+      "ready_count": 0,
+      "url": "https://raw.githubusercontent.com/aucrazy-p/tvbox-src/main/runtime.example.json",
+      "http_status": 200,
+      "elapsed": 0.1756005579999993
+    },
+    {
+      "state": "invalid",
+      "reason": "sites must be a list",
+      "sites": [],
+      "ready_count": 0,
+      "url": "https://raw.githubusercontent.com/JwOKR/MediaShell/main/Resources/native-packages.json",
+      "http_status": 200,
+      "elapsed": 0.17668514799999002
+    },
+    {
+      "state": "ready",
+      "sites": [
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "豆瓣",
+          "name": "新年快乐🥮免费分享",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "fanqecms",
+          "name": "番茄┃零零",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "catalog API responds; playback not verified",
+          "key": "taiee96",
+          "name": "极速┃零一",
+          "type": 1
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "天天",
+          "name": "热播┃零二",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "csp_Wwys",
+          "name": "农民┃零三",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "csp_Gz360",
+          "name": "瓜子┃零四",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "csp_PianKu8",
+          "name": "山楂┃零五",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "新首发",
+          "name": "首发┃零六",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "枫叶影视",
+          "name": "枫叶┃零七",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "双星99",
+          "name": "双星┃零八",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "csp_duanju",
+          "name": "盒马┃零九",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "csp_XY",
+          "name": "星丫┃零十",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "88看球",
+          "name": "体育┃十一",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "瓜子",
+          "name": "体育┃十二",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "csp_SaoHuo",
+          "name": "火火┃十三",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "csp_Czsapp",
+          "name": "厂长┃十四",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "麦田",
+          "name": "麦田┃十五",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "feiyu_video",
+          "name": "飞娱┃十六",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "剧圈99",
+          "name": "剧圈┃十七",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "天堂",
+          "name": "天堂┃十八",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "荐片",
+          "name": "荐片┃二十",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "csp_APPTe",
+          "name": "天鹅┃二一",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "csp_Jpys",
+          "name": "金牌┃二二",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "YunZhenXiang",
+          "name": "秒播┃二三",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "Osstexll",
+          "name": "八戒┃二四",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "布布影视APP",
+          "name": "大鹅┃二五",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "mac_mtyy7",
+          "name": "麦田┃网页",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "mac_dpw66",
+          "name": "66┃大片",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "mac_zymiao",
+          "name": "追影┃猫猫",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "mac_dy555",
+          "name": "三五┃电影",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "catalog API responds; playback not verified",
+          "key": "cms_baofeng",
+          "name": "暴风┃资源",
+          "type": 1
+        },
+        {
+          "state": "ok",
+          "reason": "catalog API responds; playback not verified",
+          "key": "cms_liangzi",
+          "name": "量子┃资源",
+          "type": 1
+        },
+        {
+          "state": "ok",
+          "reason": "catalog API responds; playback not verified",
+          "key": "cms_maotai",
+          "name": "茅台┃资源",
+          "type": 1
+        },
+        {
+          "state": "ok",
+          "reason": "catalog API responds; playback not verified",
+          "key": "cms_suoni",
+          "name": "索尼┃资源",
+          "type": 1
+        },
+        {
+          "state": "ok",
+          "reason": "catalog API responds; playback not verified",
+          "key": "cms_niuniu",
+          "name": "牛牛┃资源",
+          "type": 1
+        },
+        {
+          "state": "ok",
+          "reason": "catalog API responds; playback not verified",
+          "key": "cms_shandian",
+          "name": "闪电┃资源",
+          "type": 1
+        },
+        {
+          "state": "ok",
+          "reason": "catalog API responds; playback not verified",
+          "key": "cms_wujin",
+          "name": "无尽┃资源",
+          "type": 1
+        },
+        {
+          "state": "ok",
+          "reason": "catalog API responds; playback not verified",
+          "key": "cms_wujin2",
+          "name": "无尽┃源资",
+          "type": 1
+        },
+        {
+          "state": "ok",
+          "reason": "catalog API responds; playback not verified",
+          "key": "cms_yaya",
+          "name": "丫丫┃资源",
+          "type": 1
+        },
+        {
+          "state": "ok",
+          "reason": "catalog API responds; playback not verified",
+          "key": "cms_jinying",
+          "name": "金鹰┃资源",
+          "type": 1
+        },
+        {
+          "state": "ok",
+          "reason": "catalog API responds; playback not verified",
+          "key": "cms_guangsu",
+          "name": "光速┃资源",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "cms_subo",
+          "name": "速播┃资源",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "cms_haohua",
+          "name": "豪华┃资源",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "cms_jisu",
+          "name": "极速┃资源",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "cms_piaoling",
+          "name": "飘零┃影院",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "cms_feifan",
+          "name": "非凡┃资源",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "cms_feifan2",
+          "name": "非凡┃镜像",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "cms_dytt",
+          "name": "天堂┃资源",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "cms_zy360",
+          "name": "360┃资源",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "cms_tianya",
+          "name": "天涯┃影视",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "cms_diyi",
+          "name": "第一┃资源",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "cms_baidu",
+          "name": "百度┃资源",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "cms_maoyan",
+          "name": "猫眼┃资源",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "cms_bfzy2",
+          "name": "暴风┃资源",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "cms_okzyw",
+          "name": "ok┃资源",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "cms_gqc4",
+          "name": "共共┃青春",
+          "type": 1
+        },
+        {
+          "state": "unknown",
+          "reason": "catalog inspection budget exhausted",
+          "key": "cms_qlys",
+          "name": "麒麟┃影音",
+          "type": 1
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "六月有声",
+          "name": "六月┃有声",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "酷酷",
+          "name": "酷酷┃音乐",
+          "type": 3
+        },
+        {
+          "state": "invalid",
+          "reason": "spider class missing: XBPQ",
+          "key": "相声",
+          "name": "相声┃大全",
+          "type": 3
+        },
+        {
+          "state": "invalid",
+          "reason": "spider class missing: XBPQ",
+          "key": "评书",
+          "name": "评书┃大全",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "Live",
+          "name": "游戏┃直播",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "Aid",
+          "name": "急救┃知识",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "csp_Bili",
+          "name": "哔哩┃哔哩",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "csp_Bili短剧",
+          "name": "哔哩┃短剧",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "影视解说",
+          "name": "影视┃解说",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "csp_Djuu",
+          "name": "嗨歌┃悠悠",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "csp_Kugou",
+          "name": "某狗┃音乐",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "小灯塔国学",
+          "name": "宝宝📚国学",
+          "type": 3
+        },
+        {
+          "state": "unknown",
+          "reason": "client-specific JS/Python/plugin interface; not executed",
+          "key": "儿童",
+          "name": "儿童📚启蒙",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "csp_少儿",
+          "name": "学前📚教育",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "csp_小学",
+          "name": "小学📚课堂",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "csp_初中",
+          "name": "初中📚课堂",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "csp_高中",
+          "name": "高中📚课堂",
+          "type": 3
+        },
+        {
+          "state": "ok",
+          "reason": "JAR and class verified; requires TVBox playback check",
+          "key": "push_agent",
+          "name": "推送┃播放",
+          "type": 3
+        },
+        {
+          "state": "invalid",
+          "reason": "spider class missing: XPath",
+          "key": "ext_live_protocol",
+          "name": "导航 http://bhapp.top/",
+          "type": 3
+        },
+        {
+          "state": "invalid",
+          "reason": "spider class missing: XPath",
+          "key": "cc",
+          "name": "请勿相信视频中任何广告",
+          "type": 3
+        }
+      ],
+      "ready_count": 56,
+      "site_count": 77,
+      "jars": [
+        {
+          "state": "ok",
+          "url": "https://gitee.com/KYSY1/dyy/raw/master/bh2601251.jar",
+          "reason": "",
+          "md5": "0c516fd492a98492c2e41b5028495d45"
+        },
+        {
+          "state": "ok",
+          "url": "https://raw.giteeusercontent.com/KYSY1/dyy/raw/master/BH1116.jar",
+          "reason": "",
+          "md5": "32ea26a5c9a6ec0a4b38cbdb9dacf701"
+        },
+        {
+          "state": "ok",
+          "url": "https://img2.gelonghui.com/library/caa22-82cdc278-148a-46bf-9aaf-c6aee2b5d124.png",
+          "reason": "",
+          "md5": "caa22b5d283ec2bdc63f65b9310ea232"
+        },
+        {
+          "state": "ok",
+          "url": "http://mzrjk.top/唱戏/bhxq.jar",
+          "reason": "",
+          "md5": "2faffa26e94c2621d7ae3a61a9678324"
+        },
+        {
+          "state": "ok",
+          "url": "https://raw.giteeusercontent.com/taoyong1/jk/raw/master/custom_spider.jar",
+          "reason": "",
+          "md5": "446d94b58ad05ce8ec0abf4b9f1c8abd"
+        },
+        {
+          "state": "ok",
+          "url": "https://gitee.com/tianwikeji/jar/raw/master/Yoursmile.jar",
+          "reason": "",
+          "md5": "3a73848f3dbadf8da1ac3abb4e8fb227"
+        },
+        {
+          "state": "ok",
+          "url": "https://jihulab.com/bhjk1/vip/-/raw/main/BHQX.jar",
+          "reason": "",
+          "md5": "ee9718c9b4ab28929d99a401ab515312"
+        },
+        {
+          "state": "ok",
+          "url": "https://raw.giteeusercontent.com/taoyong1/jk/raw/master/xuexi1.jar",
+          "reason": "",
+          "md5": "46da6b6a6a111d7924717db2ae790de3"
+        }
+      ],
+      "url": "https://raw.githubusercontent.com/superk521/tvbox-parents/main/tvbox_Super.json",
+      "http_status": 200,
+      "elapsed": 0.22309172399999966
+    },
+    {
+      "state": "invalid",
+      "reason": "sites must be a list",
+      "sites": [],
+      "ready_count": 0,
+      "url": "https://raw.githubusercontent.com/passionsu-su/TVbox/main/appletv/apps.json",
+      "http_status": 200,
+      "elapsed": 0.17607028599999808
+    },
+    {
+      "state": "invalid",
+      "reason": "sites must be a list",
+      "sites": [],
+      "ready_count": 0,
+      "url": "https://raw.githubusercontent.com/jiji262/tvbox-sources/main/vercel.json",
+      "http_status": 200,
+      "elapsed": 0.3082321159999992
+    },
+    {
+      "state": "invalid",
+      "reason": "sites must be a list",
+      "sites": [],
+      "ready_count": 0,
+      "url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/Bili.json",
+      "http_status": 200,
+      "elapsed": 0.17410249100001352
+    },
+    {
+      "state": "invalid",
+      "reason": "invalid TVBox config",
+      "ready_count": 0,
+      "site_count": 0,
+      "url": "https://raw.githubusercontent.com/hkuc/tvbox-config/main/url.json",
+      "http_status": 200,
+      "elapsed": 0.2015129050000013
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tv51818/TVbox/master/ok.json",
+      "state": "dead",
+      "http_status": 404,
+      "reason": "HTTP 404",
+      "ready_count": 0,
+      "site_count": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/tv51818/My-TV/main/config.json",
+      "state": "dead",
+      "http_status": 404,
+      "reason": "HTTP 404",
+      "ready_count": 0,
+      "site_count": 0
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Newtxin/TVBoxSource/main/tvbox.json",
+      "state": "dead",
+      "http_status": 404,
+      "reason": "HTTP 404",
+      "ready_count": 0,
+      "site_count": 0
+    },
+    {
+      "state": "invalid",
+      "reason": "sites must be a list",
+      "sites": [],
+      "ready_count": 0,
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/wxrjck/-YSC-/refs/heads/main/wx.json",
+      "http_status": 200,
+      "elapsed": 0.08450940400000206
+    },
+    {
+      "url": "https://raw.githubusercontent.com/scovis/TVBox/main/tvbox.json",
+      "state": "dead",
+      "http_status": 404,
+      "reason": "HTTP 404",
+      "ready_count": 0,
+      "site_count": 0
+    },
+    {
+      "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/maoystv/6/main/000.json",
+      "state": "unknown",
+      "http_status": 0,
+      "reason": "<urlopen error [Errno -2] Name or service not known>",
+      "ready_count": 0,
+      "site_count": 0
+    },
+    {
+      "state": "unknown",
+      "sites": [
+        {
+          "state": "unknown",
+          "reason": "client-specific JS/Python/plugin interface; not executed",
+          "key": "c",
+          "name": "c",
+          "type": 3
+        }
+      ],
+      "ready_count": 0,
+      "site_count": 1,
+      "jars": [],
+      "url": "https://raw.githubusercontent.com/aucrazy-p/tvbox-src/main/tests/fixtures/bom.json",
+      "http_status": 200,
+      "elapsed": 0.3286370889999972
+    },
+    {
+      "state": "invalid",
+      "reason": "sites must be a list",
+      "sites": [],
+      "ready_count": 0,
+      "url": "https://raw.githubusercontent.com/ZHOUYU86/tvbox-sources/main/all.json",
+      "http_status": 200,
+      "elapsed": 0.19100886100000025
+    },
+    {
+      "state": "invalid",
+      "reason": "sites must be a list",
+      "sites": [],
+      "ready_count": 0,
+      "url": "https://raw.githubusercontent.com/passionsu-su/TVbox/main/sources/catalog.json",
+      "http_status": 200,
+      "elapsed": 0.25389599700000076
+    },
+    {
+      "state": "invalid",
+      "reason": "sites must be a list",
+      "sites": [],
+      "ready_count": 0,
+      "url": "https://raw.githubusercontent.com/jiji262/tvbox-sources/main/sources.json",
+      "http_status": 200,
+      "elapsed": 0.17386096799999962
+    },
+    {
+      "state": "invalid",
+      "reason": "sites must be a list",
+      "sites": [],
+      "ready_count": 0,
+      "url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json",
+      "http_status": 200,
+      "elapsed": 0.18273465000000044
+    },
+    {
+      "url": "http://xxx.com/tvbox.json",
+      "state": "dead",
+      "http_status": 404,
+      "reason": "HTTP 404",
+      "ready_count": 0,
+      "site_count": 0
+    },
+    {
+      "state": "invalid",
+      "reason": "sites must be a list",
+      "sites": [],
+      "ready_count": 0,
+      "url": "https://raw.githubusercontent.com/Newtxin/TVBoxSource/main/%E8%87%AA%E7%94%A8%E5%A4%9A%E4%BB%93.json",
+      "http_status": 200,
+      "elapsed": 0.2284921349999962
     }
   ],
   "discovery_warnings": [],
-  "added_sources": 3,
+  "added_sources": 1,
   "selected_source": "https://6800.kstore.vip/fish.json",
   "config_changed": false,
   "decision": "refresh source as a complete bundle; exclude unverified sites"

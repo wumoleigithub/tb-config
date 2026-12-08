@@ -132,7 +132,7 @@ https://raw.githubusercontent.com/luoliphysics/TVBOX/main/18a.json
 https://raw.githubusercontent.com/zheng197600/tvbox/main/0821.json
 
 # 自动发现：配置及至少一个站点依赖检查通过；播放需在客户端验证
-https://raw.githubusercontent.com/simonlin661107/tvbox/main/mix.json
+#dead https://raw.githubusercontent.com/simonlin661107/tvbox/main/mix.json
 https://raw.githubusercontent.com/58285474/tvbox/main/output/4k.json
 https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/fish.json
 https://raw.githubusercontent.com/simonlin661107/tvbox/main/base.json
@@ -184,3 +184,7 @@ https://raw.githubusercontent.com/qist/tvbox/master/js.json
 
 # 自动发现：配置及至少一个站点依赖检查通过；播放需在客户端验证
 https://raw.githubusercontent.com/superk521/tvbox-parents/main/tvbox_Super.json
+
+# 自动发现：配置及至少一个站点依赖检查通过；播放需在客户端验证
+https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/tvbox-osc-config-fei.json
+https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/tvbox-osc-config-min.json

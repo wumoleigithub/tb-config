@@ -188,3 +188,7 @@ https://raw.githubusercontent.com/superk521/tvbox-parents/main/tvbox_Super.json
 # 自动发现：配置及至少一个站点依赖检查通过；播放需在客户端验证
 https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/tvbox-osc-config-fei.json
 https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/tvbox-osc-config-min.json
+
+# 自动发现：配置及至少一个站点依赖检查通过；播放需在客户端验证
+https://raw.githubusercontent.com/88168/TVBox/main/api.json
+https://raw.githubusercontent.com/yujian0815/fnmedia-ext/main/proxy/assets/cat_lite.json

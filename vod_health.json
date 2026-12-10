@@ -65,7 +65,7 @@
   },
   "http://影视仓.com/": {
     "missing_count": 0,
-    "state": "unknown"
+    "state": "invalid"
   },
   "http://fty.xxooo.cf/tv": {
     "missing_count": 0,
@@ -88,7 +88,7 @@
     "state": "ready"
   },
   "http://www.mpanso.com/小米/DEMO.json": {
-    "missing_count": 28,
+    "missing_count": 29,
     "state": "dead"
   },
   "http://tvbox.xn--4kq62z5rby2qupq9ub.top/": {
@@ -132,27 +132,27 @@
     "state": "invalid"
   },
   "https://raw.githubusercontent.com/tv51818/TVbox/master/config.json": {
-    "missing_count": 28,
+    "missing_count": 29,
     "state": "dead"
   },
   "https://raw.githubusercontent.com/tv51818/My-TV/main/ok.json": {
-    "missing_count": 28,
+    "missing_count": 29,
     "state": "dead"
   },
   "https://raw.githubusercontent.com/Newtxin/TVBoxSource/main/config.json": {
-    "missing_count": 28,
+    "missing_count": 29,
     "state": "dead"
   },
   "https://raw.githubusercontent.com/wuxierj/TVBox/main/config.json": {
-    "missing_count": 28,
+    "missing_count": 29,
     "state": "dead"
   },
   "https://raw.githubusercontent.com/scovis/TVBox/main/config.json": {
-    "missing_count": 28,
+    "missing_count": 29,
     "state": "dead"
   },
   "https://raw.githubusercontent.com/Zhou-Li-Bin/Tvbox-QingNing/main/config.json": {
-    "missing_count": 28,
+    "missing_count": 29,
     "state": "dead"
   },
   "https://raw.githubusercontent.com/joelee7928/tvbox/main/all.json": {
@@ -192,15 +192,15 @@
     "state": "invalid"
   },
   "https://raw.githubusercontent.com/tv51818/TVbox/master/ok.json": {
-    "missing_count": 28,
+    "missing_count": 29,
     "state": "dead"
   },
   "https://raw.githubusercontent.com/tv51818/My-TV/main/config.json": {
-    "missing_count": 28,
+    "missing_count": 29,
     "state": "dead"
   },
   "https://raw.githubusercontent.com/Newtxin/TVBoxSource/main/tvbox.json": {
-    "missing_count": 28,
+    "missing_count": 29,
     "state": "dead"
   },
   "https://gh-proxy.com/https://raw.githubusercontent.com/wxrjck/-YSC-/refs/heads/main/wx.json": {
@@ -208,7 +208,7 @@
     "state": "invalid"
   },
   "https://raw.githubusercontent.com/scovis/TVBox/main/tvbox.json": {
-    "missing_count": 28,
+    "missing_count": 29,
     "state": "dead"
   },
   "https://github.moeyy.xyz/https://raw.githubusercontent.com/maoystv/6/main/000.json": {
@@ -244,7 +244,7 @@
     "state": "unknown"
   },
   "http://xxx.com/tvbox.json": {
-    "missing_count": 28,
+    "missing_count": 29,
     "state": "dead"
   },
   "https://raw.githubusercontent.com/Newtxin/TVBoxSource/main/%E8%87%AA%E7%94%A8%E5%A4%9A%E4%BB%93.json": {
@@ -297,7 +297,7 @@
   },
   "https://ghproxy.net/https://raw.githubusercontent.com/hebijunge/tvbox-config/main/tvbox_recommended.json": {
     "missing_count": 0,
-    "state": "unknown"
+    "state": "ready"
   },
   "https://raw.githubusercontent.com/JianghaoPi/my-tvbox-sources/main/output/live.json": {
     "missing_count": 0,
@@ -664,7 +664,7 @@
     "state": "ready"
   },
   "https://raw.githubusercontent.com/simonlin661107/tvbox/main/mix.json": {
-    "missing_count": 3,
+    "missing_count": 4,
     "state": "dead"
   },
   "https://raw.githubusercontent.com/gaijinxiang/wmz-five-src/main/src/switch.json": {
@@ -696,7 +696,7 @@
     "state": "ready"
   },
   "https://raw.githubusercontent.com/qingb188/tvbox/main/tvbox-app-premium-v5.json": {
-    "missing_count": 11,
+    "missing_count": 12,
     "state": "dead"
   },
   "https://raw.githubusercontent.com/gaijinxiang/wmz-five-src/main/index.json": {
@@ -708,7 +708,7 @@
     "state": "invalid"
   },
   "https://raw.githubusercontent.com/qingb188/tvbox/main/tvbox-app-premium-v5.2.json": {
-    "missing_count": 11,
+    "missing_count": 12,
     "state": "dead"
   },
   "https://raw.githubusercontent.com/gaijinxiang/wmz-five-src/main/config.json": {
@@ -768,7 +768,7 @@
     "state": "invalid"
   },
   "https://raw.githubusercontent.com/ZerooTTwo/tvbox-ysc-config/main/output/4k.json": {
-    "missing_count": 9,
+    "missing_count": 10,
     "state": "dead"
   },
   "https://raw.githubusercontent.com/wjs1987/tvbox-auto/main/latest.json": {
@@ -780,7 +780,7 @@
     "state": "invalid"
   },
   "https://raw.githubusercontent.com/ZerooTTwo/tvbox-ysc-config/main/output/ouge.json": {
-    "missing_count": 9,
+    "missing_count": 10,
     "state": "dead"
   },
   "https://raw.githubusercontent.com/djzcy5jzwn-arch/TVBOX/main/tv.json": {
@@ -1024,6 +1024,38 @@
     "state": "invalid"
   },
   "https://raw.githubusercontent.com/yujian0815/fnmedia-ext/main/proxy/assets/cat_lite.json": {
+    "missing_count": 0,
+    "state": "ready"
+  },
+  "https://raw.githubusercontent.com/aa3151036158/tvbox-config/main/output/4k.json": {
+    "missing_count": 0,
+    "state": "ready"
+  },
+  "https://raw.githubusercontent.com/tian881020/tvbox-config/main/yuan_ku_fast.json": {
+    "missing_count": 0,
+    "state": "ready"
+  },
+  "https://raw.githubusercontent.com/kousei416/tvbox-ysc-config/main/output/4k.json": {
+    "missing_count": 0,
+    "state": "ready"
+  },
+  "https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/all.json": {
+    "missing_count": 0,
+    "state": "ready"
+  },
+  "https://raw.githubusercontent.com/aa3151036158/tvbox-config/main/output/ouge.json": {
+    "missing_count": 0,
+    "state": "ready"
+  },
+  "https://raw.githubusercontent.com/tian881020/tvbox-config/main/danyuan_online.json": {
+    "missing_count": 0,
+    "state": "unknown"
+  },
+  "https://raw.githubusercontent.com/kousei416/tvbox-ysc-config/main/output/ouge.json": {
+    "missing_count": 0,
+    "state": "ready"
+  },
+  "https://raw.githubusercontent.com/aa3151036158/tvbox-config/main/output/sige.json": {
     "missing_count": 0,
     "state": "ready"
   }

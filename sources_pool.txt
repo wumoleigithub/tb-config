@@ -192,3 +192,12 @@ https://raw.githubusercontent.com/Xboy1101/tvbox-config/main/tvbox-osc-config-mi
 # 自动发现：配置及至少一个站点依赖检查通过；播放需在客户端验证
 https://raw.githubusercontent.com/88168/TVBox/main/api.json
 https://raw.githubusercontent.com/yujian0815/fnmedia-ext/main/proxy/assets/cat_lite.json
+
+# 自动发现：配置及至少一个站点依赖检查通过；播放需在客户端验证
+https://raw.githubusercontent.com/aa3151036158/tvbox-config/main/output/4k.json
+https://raw.githubusercontent.com/tian881020/tvbox-config/main/yuan_ku_fast.json
+https://raw.githubusercontent.com/kousei416/tvbox-ysc-config/main/output/4k.json
+https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/all.json
+https://raw.githubusercontent.com/aa3151036158/tvbox-config/main/output/ouge.json
+https://raw.githubusercontent.com/kousei416/tvbox-ysc-config/main/output/ouge.json
+https://raw.githubusercontent.com/aa3151036158/tvbox-config/main/output/sige.json

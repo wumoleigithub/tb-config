@@ -201,3 +201,9 @@ https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/al
 https://raw.githubusercontent.com/aa3151036158/tvbox-config/main/output/ouge.json
 https://raw.githubusercontent.com/kousei416/tvbox-ysc-config/main/output/ouge.json
 https://raw.githubusercontent.com/aa3151036158/tvbox-config/main/output/sige.json
+
+# 自动发现：配置及至少一个站点依赖检查通过；播放需在客户端验证
+https://raw.githubusercontent.com/clvr024/tvbox-pub/main/sub/0.json
+https://raw.githubusercontent.com/oiybu/tvbox-ysc-config/main/output/4k.json
+https://raw.githubusercontent.com/clvr024/tvbox-pub/main/sub/1.json
+https://raw.githubusercontent.com/oiybu/tvbox-ysc-config/main/output/fty.json

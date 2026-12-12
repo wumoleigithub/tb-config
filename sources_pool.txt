@@ -195,7 +195,7 @@ https://raw.githubusercontent.com/yujian0815/fnmedia-ext/main/proxy/assets/cat_l
 
 # 自动发现：配置及至少一个站点依赖检查通过；播放需在客户端验证
 https://raw.githubusercontent.com/aa3151036158/tvbox-config/main/output/4k.json
-https://raw.githubusercontent.com/tian881020/tvbox-config/main/yuan_ku_fast.json
+#dead https://raw.githubusercontent.com/tian881020/tvbox-config/main/yuan_ku_fast.json
 https://raw.githubusercontent.com/kousei416/tvbox-ysc-config/main/output/4k.json
 https://raw.githubusercontent.com/jovian-zhibai/tvbox-sync-config/main/output/all.json
 https://raw.githubusercontent.com/aa3151036158/tvbox-config/main/output/ouge.json
@@ -207,3 +207,7 @@ https://raw.githubusercontent.com/clvr024/tvbox-pub/main/sub/0.json
 https://raw.githubusercontent.com/oiybu/tvbox-ysc-config/main/output/4k.json
 https://raw.githubusercontent.com/clvr024/tvbox-pub/main/sub/1.json
 https://raw.githubusercontent.com/oiybu/tvbox-ysc-config/main/output/fty.json
+
+# 自动发现：配置及至少一个站点依赖检查通过；播放需在客户端验证
+https://raw.githubusercontent.com/henjinniu-taurus/tvbox-zhizi/main/zhizi_core.json
+https://raw.githubusercontent.com/henjinniu-taurus/tvbox-zhizi/main/zhizi_core_jsd.json

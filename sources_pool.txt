@@ -211,3 +211,6 @@ https://raw.githubusercontent.com/oiybu/tvbox-ysc-config/main/output/fty.json
 # 自动发现：配置及至少一个站点依赖检查通过；播放需在客户端验证
 https://raw.githubusercontent.com/henjinniu-taurus/tvbox-zhizi/main/zhizi_core.json
 https://raw.githubusercontent.com/henjinniu-taurus/tvbox-zhizi/main/zhizi_core_jsd.json
+
+# 自动发现：配置及至少一个站点依赖检查通过；播放需在客户端验证
+https://raw.githubusercontent.com/neilkingmax/tvbox-config/main/tvbox.json

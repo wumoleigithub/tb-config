@@ -12,7 +12,7 @@ https://cdn.jsdelivr.net/gh/wumoleigithub/tb-config@main/config.json
 https://cdn.jsdelivr.net/gh/wumoleigithub/tb-config@main/active_lives.m3u
 ```
 
-> 源由 GitHub Actions 每天 UTC 02:00 自动发现、检测并更新，也可手动触发。
+> 源由 GitHub Actions 每月 1 日 UTC 02:00 自动发现、检测并更新，也可手动触发。
 
 ## 直播地址验证
 
@@ -62,7 +62,7 @@ python3 check_sources.py --live-only
 # 预览检测结果，不写文件
 python3 check_sources.py --live-only --dry-run
 
-# 完整扫描（每天自动执行）：扩展点播资源池、更新配置，再发现及修复直播
+# 完整扫描（每月自动执行）：扩展点播资源池、更新配置，再发现及修复直播
 python3 check_sources.py
 
 # 自定义并发、单地址超时和解码时长
@@ -112,7 +112,7 @@ GitHub Actions 和本地检测结果可能不同。短时解码通过不保证�
 目录不可用时继续检查现有来源；地区限制、网页播放器、DRM 或需登录的地址不会因
 被目录收录就自动变成可播放地址。免费属性依据上游目录的收录规则。
 
-GitHub Actions 每天执行完整流程，结果有变化时自动提交播放列表和配置。
+GitHub Actions 每月执行完整流程，结果有变化时自动提交播放列表和配置。
 本地修改需提交并推送后，新规则才会在 GitHub 定时任务及订阅地址上生效。
 
 ## 点播资源池自动扩展与检查
@@ -165,4 +165,4 @@ python3 check_sources.py --vod-only --vod-discovery-limit 80
 python3 discover_sources.py
 ```
 
-这些修改提交并推送后，GitHub 的每日任务才会采用新流程；本地执行会立即更新本地文件。
+这些修改提交并推送后，GitHub 的每月定时任务才会采用新流程；本地执行会立即更新本地文件。
